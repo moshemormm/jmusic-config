@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:33:07.357705+00:00",
+  "generatedAt": "2026-11-30T10:42:25.685359+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -28,7 +28,7 @@
   "artistReadErrors": 2,
   "youtubeExpandErrors": 0,
   "youtubeAlbumSourceItems": 545,
-  "youtubeSingleSourceItems": 888,
+  "youtubeSingleSourceItems": 890,
   "youtubePopularSongSourceItems": 1199,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
@@ -42,22 +42,22 @@
     "alternative",
     "american_pop"
   ],
-  "youtubeAlbumDrilldownReads": 1,
+  "youtubeAlbumDrilldownReads": 2,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 7,
-  "itunesCacheHits": 1431,
+  "itunesNetworkReads": 17,
+  "itunesCacheHits": 1432,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
   "itemsSkippedNoItunesCandidate": 270,
-  "itemsSkippedWeakItunesCandidate": 58,
+  "itemsSkippedWeakItunesCandidate": 60,
   "itemsSkippedMissingItunesReleaseDate": 23,
-  "itemsSkippedOldRelease": 894,
-  "itemsGeneratedBeforeDedupe": 188,
-  "itemsGeneratedAfterDedupe": 170,
+  "itemsSkippedOldRelease": 895,
+  "itemsGeneratedBeforeDedupe": 187,
+  "itemsGeneratedAfterDedupe": 169,
   "albumsGeneratedAfterDedupe": 17,
-  "singlesGeneratedAfterDedupe": 153,
+  "singlesGeneratedAfterDedupe": 152,
   "artistsWithAutoAliases": [
     {
       "artistName": "אבי אילסון",
@@ -4147,6 +4147,58 @@
         "leizr luyd",
         "leizr luid"
       ],
+      "title": "Back To The Mountain (Unplugged version)",
+      "expectedType": "SINGLE",
+      "bestScore": 0,
+      "details": {
+        "titleScore": 0,
+        "artistScore": 0,
+        "artistGatePassed": false,
+        "titleGatePassed": false,
+        "candidateTitle": "$ome $exy $ongs 4 U",
+        "candidateArtist": "PARTYNEXTDOOR & Drake",
+        "wrapperType": "collection",
+        "kind": null,
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
+      "artistName": "לייזר לויד",
+      "artistChannelId": "UC5KW-xg23asJAA5PTezyzzQ",
+      "aliasesUsed": [
+        "לייזר לויד",
+        "Laser Lloyd",
+        "leizr loyd",
+        "leizr loid",
+        "leizr luyd",
+        "leizr luid"
+      ],
+      "title": "Be (Rock Mix) [Live]",
+      "expectedType": "SINGLE",
+      "bestScore": 24,
+      "details": {
+        "titleScore": 0,
+        "artistScore": 18,
+        "artistGatePassed": false,
+        "titleGatePassed": false,
+        "candidateTitle": "Peace Is The Mission",
+        "candidateArtist": "Major Lazer",
+        "wrapperType": "track",
+        "kind": "song",
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
+      "artistName": "לייזר לויד",
+      "artistChannelId": "UC5KW-xg23asJAA5PTezyzzQ",
+      "aliasesUsed": [
+        "לייזר לויד",
+        "Laser Lloyd",
+        "leizr loyd",
+        "leizr loid",
+        "leizr luyd",
+        "leizr luid"
+      ],
       "title": "Help is on Its Way",
       "expectedType": "SINGLE",
       "bestScore": 18,
@@ -4896,8 +4948,8 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwjq"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwi1"
     }
   ],
-  "completedAt": "2026-11-29T09:41:06.814398+00:00"
+  "completedAt": "2026-11-30T10:51:28.721881+00:00"
 }
