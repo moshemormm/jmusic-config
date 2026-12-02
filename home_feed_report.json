@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:12:11.789292+00:00",
+  "generatedAt": "2026-12-02T23:27:43.951179+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -24,16 +24,16 @@
   "itunes429SleepSeconds": 90,
   "itunesMaxRetries": 2,
   "maxItunesLookupsTotal": 1000,
-  "artistNetworkReads": 283,
-  "artistReadErrors": 3,
-  "youtubeExpandErrors": 1,
-  "youtubeAlbumSourceItems": 544,
-  "youtubeSingleSourceItems": 889,
-  "youtubePopularSongSourceItems": 1193,
+  "artistNetworkReads": 284,
+  "artistReadErrors": 2,
+  "youtubeExpandErrors": 0,
+  "youtubeAlbumSourceItems": 546,
+  "youtubeSingleSourceItems": 892,
+  "youtubePopularSongSourceItems": 1199,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 6,
-  "artistGenreArtistsGenerated": 383,
+  "artistGenreArtistsGenerated": 384,
   "supportedGenres": [
     "hasidic",
     "israeli",
@@ -42,22 +42,22 @@
     "alternative",
     "american_pop"
   ],
-  "youtubeAlbumDrilldownReads": 0,
+  "youtubeAlbumDrilldownReads": 3,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 0,
-  "itunesCacheHits": 1433,
+  "itunesNetworkReads": 21,
+  "itunesCacheHits": 1432,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
-  "itemsSkippedNoItunesCandidate": 271,
-  "itemsSkippedWeakItunesCandidate": 59,
+  "itemsSkippedNoItunesCandidate": 277,
+  "itemsSkippedWeakItunesCandidate": 58,
   "itemsSkippedMissingItunesReleaseDate": 23,
-  "itemsSkippedOldRelease": 895,
-  "itemsGeneratedBeforeDedupe": 185,
-  "itemsGeneratedAfterDedupe": 167,
-  "albumsGeneratedAfterDedupe": 17,
-  "singlesGeneratedAfterDedupe": 150,
+  "itemsSkippedOldRelease": 893,
+  "itemsGeneratedBeforeDedupe": 187,
+  "itemsGeneratedAfterDedupe": 169,
+  "albumsGeneratedAfterDedupe": 18,
+  "singlesGeneratedAfterDedupe": 151,
   "artistsWithAutoAliases": [
     {
       "artistName": "אבי אילסון",
@@ -3601,27 +3601,6 @@
       }
     },
     {
-      "artistName": "TYH Boys",
-      "artistChannelId": "UCtQiRYkrvrMlTmqEQy78vAA",
-      "aliasesUsed": [
-        "TYH Boys"
-      ],
-      "title": "The 12 Pesukim (Part Three)",
-      "expectedType": "SINGLE",
-      "bestScore": 48,
-      "details": {
-        "titleScore": 48,
-        "artistScore": 0,
-        "artistGatePassed": false,
-        "titleGatePassed": true,
-        "candidateTitle": "The 12 Pesukim (Part Two) - Single",
-        "candidateArtist": "Thank You Hashem",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
       "artistName": "Yidi Bialostozky",
       "artistChannelId": "UCsOh9VaqwlAyjoS7cU1nxdw",
       "aliasesUsed": [
@@ -4922,20 +4901,8 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwjz"
-    },
-    {
-      "type": "artist_read_failed",
-      "artistName": "מנדי וייס",
-      "artistChannelId": "UC271gYsK8n1WVeBTyiDjYEA",
-      "message": "'musicImmersiveHeaderRenderer'"
-    },
-    {
-      "type": "youtube_expand_failed",
-      "artistChannelId": "UCTKCxKIKaTwEZ3p-zezdP9g",
-      "category": "singles",
-      "message": "\"Unable to find 'header' using path ['contents', 'singleColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'header', 'musicSideAlignedItemRenderer', 'endItems', 0, 'musicSortFilterButtonRenderer', 'menu', 'musicMultiSelectMenuRenderer', 'options'] on {'contents"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwjB"
     }
   ],
-  "completedAt": "2026-12-01T18:20:24.633061+00:00"
+  "completedAt": "2026-12-02T23:37:37.190329+00:00"
 }
