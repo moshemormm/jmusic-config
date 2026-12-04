@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T23:27:43.951179+00:00",
+  "generatedAt": "2026-12-04T02:36:21.966182+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -28,8 +28,8 @@
   "artistReadErrors": 2,
   "youtubeExpandErrors": 0,
   "youtubeAlbumSourceItems": 546,
-  "youtubeSingleSourceItems": 892,
-  "youtubePopularSongSourceItems": 1199,
+  "youtubeSingleSourceItems": 896,
+  "youtubePopularSongSourceItems": 1200,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 6,
@@ -42,22 +42,22 @@
     "alternative",
     "american_pop"
   ],
-  "youtubeAlbumDrilldownReads": 3,
+  "youtubeAlbumDrilldownReads": 2,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 21,
-  "itunesCacheHits": 1432,
+  "itunesNetworkReads": 12,
+  "itunesCacheHits": 1440,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
   "itemsSkippedNoItunesCandidate": 277,
-  "itemsSkippedWeakItunesCandidate": 58,
+  "itemsSkippedWeakItunesCandidate": 59,
   "itemsSkippedMissingItunesReleaseDate": 23,
-  "itemsSkippedOldRelease": 893,
-  "itemsGeneratedBeforeDedupe": 187,
-  "itemsGeneratedAfterDedupe": 169,
-  "albumsGeneratedAfterDedupe": 18,
-  "singlesGeneratedAfterDedupe": 151,
+  "itemsSkippedOldRelease": 895,
+  "itemsGeneratedBeforeDedupe": 188,
+  "itemsGeneratedAfterDedupe": 171,
+  "albumsGeneratedAfterDedupe": 17,
+  "singlesGeneratedAfterDedupe": 154,
   "artistsWithAutoAliases": [
     {
       "artistName": "אבי אילסון",
@@ -4812,6 +4812,32 @@
       }
     },
     {
+      "artistName": "צליל וזמר",
+      "artistChannelId": "UCAPjT-v_5MLUUFra6tb-Pkg",
+      "aliasesUsed": [
+        "צליל וזמר",
+        "Sound and singer",
+        "tzlil ozmr",
+        "tzlil ozmer",
+        "tzlil uzmr",
+        "tzlil uzmer"
+      ],
+      "title": "Volume 2",
+      "expectedType": "ALBUM",
+      "bestScore": 6,
+      "details": {
+        "titleScore": 0,
+        "artistScore": 0,
+        "artistGatePassed": false,
+        "titleGatePassed": false,
+        "candidateTitle": "A Rush of Blood to the Head",
+        "candidateArtist": "Coldplay",
+        "wrapperType": "collection",
+        "kind": null,
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
       "artistName": "שמוליק קליין",
       "artistChannelId": "UCDL3ZI-bidleJqCdmLFgsCw",
       "aliasesUsed": [
@@ -4901,8 +4927,8 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwjB"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwi8"
     }
   ],
-  "completedAt": "2026-12-02T23:37:37.190329+00:00"
+  "completedAt": "2026-12-04T02:44:34.270981+00:00"
 }
