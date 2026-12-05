@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:36:21.966182+00:00",
+  "generatedAt": "2026-12-05T09:53:49.599783+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -29,7 +29,7 @@
   "youtubeExpandErrors": 0,
   "youtubeAlbumSourceItems": 546,
   "youtubeSingleSourceItems": 896,
-  "youtubePopularSongSourceItems": 1200,
+  "youtubePopularSongSourceItems": 1199,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 6,
@@ -42,22 +42,22 @@
     "alternative",
     "american_pop"
   ],
-  "youtubeAlbumDrilldownReads": 2,
+  "youtubeAlbumDrilldownReads": 0,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 12,
-  "itunesCacheHits": 1440,
+  "itunesNetworkReads": 18,
+  "itunesCacheHits": 1439,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
-  "itemsSkippedNoItunesCandidate": 277,
-  "itemsSkippedWeakItunesCandidate": 59,
+  "itemsSkippedNoItunesCandidate": 279,
+  "itemsSkippedWeakItunesCandidate": 58,
   "itemsSkippedMissingItunesReleaseDate": 23,
-  "itemsSkippedOldRelease": 895,
+  "itemsSkippedOldRelease": 894,
   "itemsGeneratedBeforeDedupe": 188,
   "itemsGeneratedAfterDedupe": 171,
-  "albumsGeneratedAfterDedupe": 17,
-  "singlesGeneratedAfterDedupe": 154,
+  "albumsGeneratedAfterDedupe": 18,
+  "singlesGeneratedAfterDedupe": 153,
   "artistsWithAutoAliases": [
     {
       "artistName": "אבי אילסון",
@@ -4194,32 +4194,6 @@
       }
     },
     {
-      "artistName": "מנדי גולדברג",
-      "artistChannelId": "UCZgmglzC29i40G3cBx15rPA",
-      "aliasesUsed": [
-        "מנדי גולדברג",
-        "Mandy Goldberg",
-        "mndi goldbrg",
-        "mndi goldvrg",
-        "mndi guldbrg",
-        "mndi guldvrg"
-      ],
-      "title": "איך שריי צו דיר",
-      "expectedType": "SINGLE",
-      "bestScore": 40,
-      "details": {
-        "titleScore": 16,
-        "artistScore": 18,
-        "artistGatePassed": false,
-        "titleGatePassed": false,
-        "candidateTitle": "תמיד אוהב אותי (גרסת יידיש) - Single",
-        "candidateArtist": "Mendy Twerski, Akay & Sruli Broncher",
-        "wrapperType": "track",
-        "kind": "song",
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
       "artistName": "מנדי וולד",
       "artistChannelId": "UCqYGK7-bY_nvTHfJsjFggOQ",
       "aliasesUsed": [
@@ -4721,16 +4695,16 @@
         "Amram Adar",
         "amrm"
       ],
-      "title": "Yaldi (feat. Avraham Fried)",
+      "title": "Despacito (feat. Maccabeats & Itzik Shamli) [Acapella]",
       "expectedType": "SINGLE",
-      "bestScore": 32,
+      "bestScore": 65,
       "details": {
-        "titleScore": 0,
-        "artistScore": 32,
+        "titleScore": 30,
+        "artistScore": 35,
         "artistGatePassed": true,
-        "titleGatePassed": false,
-        "candidateTitle": "ילדי - Single",
-        "candidateArtist": "Amram Adar & Avraham Fried",
+        "titleGatePassed": true,
+        "candidateTitle": "Despacito (Acapella) [feat. Maccabeats & איציק שמלי] - Single",
+        "candidateArtist": "Amram Adar",
         "wrapperType": "collection",
         "kind": null,
         "rapidfuzzEnabled": true
@@ -4744,16 +4718,16 @@
         "Amram Adar",
         "amrm"
       ],
-      "title": "Despacito (feat. Maccabeats & Itzik Shamli) [Acapella]",
+      "title": "Yaldi (feat. Avraham Fried)",
       "expectedType": "SINGLE",
-      "bestScore": 65,
+      "bestScore": 32,
       "details": {
-        "titleScore": 30,
-        "artistScore": 35,
+        "titleScore": 0,
+        "artistScore": 32,
         "artistGatePassed": true,
-        "titleGatePassed": true,
-        "candidateTitle": "Despacito (Acapella) [feat. Maccabeats & איציק שמלי] - Single",
-        "candidateArtist": "Amram Adar",
+        "titleGatePassed": false,
+        "candidateTitle": "ילדי - Single",
+        "candidateArtist": "Amram Adar & Avraham Fried",
         "wrapperType": "collection",
         "kind": null,
         "rapidfuzzEnabled": true
@@ -4927,8 +4901,8 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwi8"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwiE"
     }
   ],
-  "completedAt": "2026-12-04T02:44:34.270981+00:00"
+  "completedAt": "2026-12-05T10:02:56.292523+00:00"
 }
