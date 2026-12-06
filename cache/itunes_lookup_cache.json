@@ -182089,5 +182089,29 @@
     }
   ],
   "{\"aliases\": [\"מנדי גולדברג\", \"Mandy Goldberg\", \"mndi goldbrg\", \"mndi goldvrg\", \"mndi guldbrg\", \"mndi guldvrg\"], \"country\": \"IL\", \"expectedType\": \"SINGLE\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"ניגון רבי דוד מלעלוב\"}": [],
-  "{\"aliases\": [\"משה מנדלוביץ\", \"Moshe Mandelovich\", \"moshe mndlobitz\", \"moshe mndlobiz\", \"moshe mndlobytz\", \"moshe mndlobyz\"], \"country\": \"IL\", \"expectedType\": \"ALBUM\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"Off The Record 4 (Regesh)\"}": []
+  "{\"aliases\": [\"משה מנדלוביץ\", \"Moshe Mandelovich\", \"moshe mndlobitz\", \"moshe mndlobiz\", \"moshe mndlobytz\", \"moshe mndlobyz\"], \"country\": \"IL\", \"expectedType\": \"ALBUM\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"Off The Record 4 (Regesh)\"}": [],
+  "{\"aliases\": [\"גד אלבז\", \"Gad Elbaz\", \"gd\"], \"country\": \"IL\", \"expectedType\": \"ALBUM\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"כמעט שקט\"}": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 321386717,
+      "collectionId": 6796366808,
+      "amgArtistId": 1034996,
+      "artistName": "Gad Elbaz",
+      "collectionName": "כמעט שקט - EP",
+      "collectionCensoredName": "כמעט שקט - EP",
+      "artistViewUrl": "https://music.apple.com/il/artist/gad-elbaz/321386717?uo=4",
+      "collectionViewUrl": "https://music.apple.com/il/album/%D7%9B%D7%9E%D7%A2%D7%98-%D7%A9%D7%A7%D7%98-ep/6796366808?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/80/39/cc8039aa-01e3-d054-5298-2b2d02dca98f/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/80/39/cc8039aa-01e3-d054-5298-2b2d02dca98f/cover.jpg/100x100bb.jpg",
+      "collectionPrice": 19.5,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 5,
+      "copyright": "℗ 2006 Shlomi Cohen Zoab Entertainment",
+      "country": "ISR",
+      "currency": "ILS",
+      "releaseDate": "2006-01-01T00:00:00Z",
+      "primaryGenreName": "Klezmer"
+    }
+  ]
 }
