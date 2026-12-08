@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:37:58.922701+00:00",
+  "generatedAt": "2026-12-08T12:29:04.578385+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -29,7 +29,7 @@
   "youtubeExpandErrors": 0,
   "youtubeAlbumSourceItems": 546,
   "youtubeSingleSourceItems": 896,
-  "youtubePopularSongSourceItems": 1199,
+  "youtubePopularSongSourceItems": 1198,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 6,
@@ -42,22 +42,22 @@
     "alternative",
     "american_pop"
   ],
-  "youtubeAlbumDrilldownReads": 1,
+  "youtubeAlbumDrilldownReads": 3,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 6,
-  "itunesCacheHits": 1441,
+  "itunesNetworkReads": 42,
+  "itunesCacheHits": 1435,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
-  "itemsSkippedNoItunesCandidate": 278,
+  "itemsSkippedNoItunesCandidate": 279,
   "itemsSkippedWeakItunesCandidate": 58,
   "itemsSkippedMissingItunesReleaseDate": 23,
-  "itemsSkippedOldRelease": 896,
-  "itemsGeneratedBeforeDedupe": 187,
-  "itemsGeneratedAfterDedupe": 170,
+  "itemsSkippedOldRelease": 891,
+  "itemsGeneratedBeforeDedupe": 191,
+  "itemsGeneratedAfterDedupe": 173,
   "albumsGeneratedAfterDedupe": 18,
-  "singlesGeneratedAfterDedupe": 152,
+  "singlesGeneratedAfterDedupe": 155,
   "artistsWithAutoAliases": [
     {
       "artistName": "אבי אילסון",
@@ -4438,6 +4438,32 @@
         "mkhlt shyrh",
         "mkhlt shyr"
       ],
+      "title": "Raneni (רננו)",
+      "expectedType": "SINGLE",
+      "bestScore": 75,
+      "details": {
+        "titleScore": 60,
+        "artistScore": 20,
+        "artistGatePassed": false,
+        "titleGatePassed": true,
+        "candidateTitle": "Raneni (רננו) - Single",
+        "candidateArtist": "Shaya Lebron, Mendy Hershkowitz Band & The Shira Choir",
+        "wrapperType": "track",
+        "kind": "song",
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
+      "artistName": "מקהלת שירה",
+      "artistChannelId": "UCT6JlUQFuSe_4zQ_9cQpJWA",
+      "aliasesUsed": [
+        "מקהלת שירה",
+        "A singing choir",
+        "mkhlt shirh",
+        "mkhlt shir",
+        "mkhlt shyrh",
+        "mkhlt shyr"
+      ],
       "title": "Rozo D’Shabbos (רזא דשבת)",
       "expectedType": "SINGLE",
       "bestScore": 75,
@@ -4500,32 +4526,6 @@
         "titleGatePassed": true,
         "candidateTitle": "Shofar (שופר) - Single",
         "candidateArtist": "Shaya Lebron, The Shira Choir & Mendy Hershkowitz Band",
-        "wrapperType": "track",
-        "kind": "song",
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
-      "artistName": "מקהלת שירה",
-      "artistChannelId": "UCT6JlUQFuSe_4zQ_9cQpJWA",
-      "aliasesUsed": [
-        "מקהלת שירה",
-        "A singing choir",
-        "mkhlt shirh",
-        "mkhlt shir",
-        "mkhlt shyrh",
-        "mkhlt shyr"
-      ],
-      "title": "Zich Mich Oief",
-      "expectedType": "SINGLE",
-      "bestScore": 75,
-      "details": {
-        "titleScore": 60,
-        "artistScore": 20,
-        "artistGatePassed": false,
-        "titleGatePassed": true,
-        "candidateTitle": "Zich Mich Oief - Single",
-        "candidateArtist": "Mordechai Kohn, Motty Ilowitz & The Shira Choir",
         "wrapperType": "track",
         "kind": "song",
         "rapidfuzzEnabled": true
@@ -4901,8 +4901,8 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwim"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CAoQ8JMBGAEiEwiy"
     }
   ],
-  "completedAt": "2026-12-07T10:45:39.715786+00:00"
+  "completedAt": "2026-12-08T12:39:37.937826+00:00"
 }
