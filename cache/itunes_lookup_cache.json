@@ -183272,5 +183272,73 @@
       "releaseDate": "2025-03-23T07:00:00Z",
       "primaryGenreName": "Pop"
     }
+  ],
+  "{\"aliases\": [\"אביש ברודט\", \"Avish Brodt\", \"brodt\", \"brudt\", \"brvdt\", \"brwdt\"], \"country\": \"IL\", \"expectedType\": \"ALBUM\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"Regesh, Vol. 2\"}": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 388857181,
+      "collectionId": 1462495521,
+      "artistName": "אביש בראדט",
+      "collectionName": "Regesh, Vol. 2",
+      "collectionCensoredName": "Regesh, Vol. 2",
+      "artistViewUrl": "https://music.apple.com/il/artist/%D7%90%D7%91%D7%99%D7%A9-%D7%91%D7%A8%D7%90%D7%93%D7%98/388857181?uo=4",
+      "collectionViewUrl": "https://music.apple.com/il/album/regesh-vol-2/1462495521?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/44/0f/fa/440ffa4a-8551-c342-f100-c0bae71f5f5c/407906.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/44/0f/fa/440ffa4a-8551-c342-f100-c0bae71f5f5c/407906.jpg/100x100bb.jpg",
+      "collectionPrice": 26.1,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 9,
+      "copyright": "℗ 1984 Abish Brodt",
+      "country": "ISR",
+      "currency": "ILS",
+      "releaseDate": "1984-01-01T00:00:00Z",
+      "primaryGenreName": "Worldwide"
+    },
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 388857181,
+      "collectionId": 1461426490,
+      "artistName": "אביש בראדט",
+      "collectionName": "Regesh, Vol. 7 - Shabbos 2",
+      "collectionCensoredName": "Regesh, Vol. 7 - Shabbos 2",
+      "artistViewUrl": "https://music.apple.com/il/artist/%D7%90%D7%91%D7%99%D7%A9-%D7%91%D7%A8%D7%90%D7%93%D7%98/388857181?uo=4",
+      "collectionViewUrl": "https://music.apple.com/il/album/regesh-vol-7-shabbos-2/1461426490?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3b/d4/c4/3bd4c44e-14c4-38ce-4c81-132a9cc71e8a/406842.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3b/d4/c4/3bd4c44e-14c4-38ce-4c81-132a9cc71e8a/406842.jpg/100x100bb.jpg",
+      "collectionPrice": 26.1,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 9,
+      "copyright": "℗ 2005 Abish Brodt",
+      "country": "ISR",
+      "currency": "ILS",
+      "releaseDate": "2005-01-01T00:00:00Z",
+      "primaryGenreName": "Worldwide"
+    }
+  ],
+  "{\"aliases\": [\"דובי מייזעלס\", \"Dobby Maysels\", \"dobi meizls\", \"dobi meizals\", \"dobi meyzls\", \"dobi meyzals\"], \"country\": \"IL\", \"expectedType\": \"SINGLE\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"Nagila (נגילה)\"}": [],
+  "{\"aliases\": [\"יונתן רזאל\", \"Jonathan Razel\", \"iontn rzl\", \"ionsn rzl\", \"iuntn rzl\", \"iunsn rzl\"], \"country\": \"IL\", \"expectedType\": \"ALBUM\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"Sach Hakol\"}": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 584307622,
+      "collectionId": 1098424582,
+      "artistName": "Yonatan Razel",
+      "collectionName": "סך הכל",
+      "collectionCensoredName": "סך הכל",
+      "artistViewUrl": "https://music.apple.com/il/artist/yonatan-razel/584307622?uo=4",
+      "collectionViewUrl": "https://music.apple.com/il/album/%D7%A1%D7%9A-%D7%94%D7%9B%D7%9C/1098424582?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/10/28/78/10287822-be30-f5ff-b76c-855061d4d838/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/10/28/78/10287822-be30-f5ff-b76c-855061d4d838/cover.jpg/100x100bb.jpg",
+      "collectionPrice": 29.9,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 12,
+      "copyright": "℗ 2011 The Eighth Note",
+      "country": "ISR",
+      "currency": "ILS",
+      "releaseDate": "2011-01-01T00:00:00Z",
+      "primaryGenreName": "Worldwide"
+    }
   ]
 }
