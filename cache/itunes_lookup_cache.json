@@ -183340,5 +183340,28 @@
       "releaseDate": "2011-01-01T00:00:00Z",
       "primaryGenreName": "Worldwide"
     }
+  ],
+  "{\"aliases\": [\"Yechiel Giniger\"], \"country\": \"IL\", \"expectedType\": \"SINGLE\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"It's The !\"}": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 1695155597,
+      "collectionId": 6845562556,
+      "artistName": "Yechiel Giniger",
+      "collectionName": "It's The ! - Single",
+      "collectionCensoredName": "It's The ! - Single",
+      "artistViewUrl": "https://music.apple.com/il/artist/yechiel-giniger/1695155597?uo=4",
+      "collectionViewUrl": "https://music.apple.com/il/album/its-the-single/6845562556?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/75/81/9175817c-b165-55df-0740-cbd363d8a7dd/artwork.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/75/81/9175817c-b165-55df-0740-cbd363d8a7dd/artwork.jpg/100x100bb.jpg",
+      "collectionPrice": 3.9,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 1,
+      "copyright": "℗ 2026 Chili",
+      "country": "ISR",
+      "currency": "ILS",
+      "releaseDate": "2026-12-13T08:00:00Z",
+      "primaryGenreName": "Singer/Songwriter"
+    }
   ]
 }
