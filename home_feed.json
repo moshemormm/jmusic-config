@@ -1,12 +1,12 @@
 {
   "version": 10,
-  "generatedAt": "2026-12-13T15:07:48.580034+00:00",
+  "generatedAt": "2026-12-14T16:28:06.560422+00:00",
   "source": "itunes_youtube_music",
   "strategy": "itunes_metadata_youtube_playback_ids_hebrew_transliteration_popular_rankings_monthly_sorted_artist_genre_shelves",
   "allowedArtistsCount": 286,
-  "itemsCount": 176,
-  "albumsCount": 18,
-  "singlesCount": 158,
+  "itemsCount": 173,
+  "albumsCount": 17,
+  "singlesCount": 156,
   "popularArtistsCount": 20,
   "popularSongsCount": 20,
   "artistGenreShelvesCount": 6,
@@ -4855,90 +4855,6 @@
       "itunesKind": "song",
       "trackCount": 1,
       "primaryGenreName": "Pop"
-    },
-    {
-      "type": "SINGLE",
-      "title": "ימלוך (feat. ברי סחרוף)",
-      "youtubeTitle": "ימלוך (feat. ברי סחרוף)",
-      "originalTitle": "ימלוך (feat. ברי סחרוף)",
-      "itunesTitle": "ימלוך (feat. ברי סחרוף) - Single",
-      "artistName": "דניאל זמיר",
-      "youtubeArtistName": "דניאל זמיר",
-      "originalArtistName": "דניאל זמיר",
-      "artistChannelId": "UCjRWwaF--TdsVmuY4EMo4zw",
-      "youtubeId": "MPREb_IxSou9spHFS",
-      "youtubeBrowseId": "MPREb_IxSou9spHFS",
-      "youtubeVideoId": "2UUFjOof6AA",
-      "itunesCollectionId": 6777325701,
-      "itunesTrackId": 6777325709,
-      "itunesUrl": "https://music.apple.com/il/album/%D7%99%D7%9E%D7%9C%D7%95%D7%9A-feat-%D7%91%D7%A8%D7%99-%D7%A1%D7%97%D7%A8%D7%95%D7%A3/6777325701?i=6777325709&uo=4",
-      "itunesArtistName": "Daniel Zamir",
-      "releaseDate": "2026-06-16",
-      "releaseDatePrecision": "day",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/57/c6/9557c610-f4a0-fdc1-8d09-4d5535005c8e/cover.jpg/1000x1000bb.jpg",
-      "source": "itunes",
-      "confidence": "high",
-      "matchScore": 101,
-      "itunesWrapperType": "track",
-      "itunesKind": "song",
-      "trackCount": 1,
-      "primaryGenreName": "Israeli"
-    },
-    {
-      "type": "ALBUM",
-      "title": "IMPACT 3",
-      "youtubeTitle": "IMPACT 3",
-      "originalTitle": "IMPACT 3",
-      "itunesTitle": "IMPACT 3 (UPMIX)",
-      "artistName": "DJ Farbreng",
-      "youtubeArtistName": "DJ Farbreng",
-      "originalArtistName": "DJ Farbreng",
-      "artistChannelId": "UCfWRyQLkrtC0G3sG001vq8A",
-      "youtubeId": "MPREb_ypcLv34fBaI",
-      "youtubeBrowseId": "MPREb_ypcLv34fBaI",
-      "youtubeVideoId": null,
-      "itunesCollectionId": 6781770635,
-      "itunesTrackId": null,
-      "itunesUrl": "https://music.apple.com/il/album/impact-3-upmix/6781770635?uo=4",
-      "itunesArtistName": "Thank You Hashem & DJ Farbreng",
-      "releaseDate": "2026-06-16",
-      "releaseDatePrecision": "day",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/43/97/2f439713-3d7e-a55c-9a13-e1bf7c373594/artwork.jpg/1000x1000bb.jpg",
-      "source": "itunes",
-      "confidence": "high",
-      "matchScore": 94,
-      "itunesWrapperType": "collection",
-      "itunesKind": null,
-      "trackCount": 7,
-      "primaryGenreName": "Pop"
-    },
-    {
-      "type": "SINGLE",
-      "title": "הייליג",
-      "youtubeTitle": "הייליג",
-      "originalTitle": "הייליג",
-      "itunesTitle": "הייליג - Single",
-      "artistName": "עמירן דביר",
-      "youtubeArtistName": "עמירן דביר",
-      "originalArtistName": "עמירן דביר",
-      "artistChannelId": "UCL5sL2wnxCI4l-O_zaxUFhw",
-      "youtubeId": "MPREb_yVD4ChiUNuh",
-      "youtubeBrowseId": "MPREb_yVD4ChiUNuh",
-      "youtubeVideoId": "MURY95oxxfI",
-      "itunesCollectionId": 6780467610,
-      "itunesTrackId": null,
-      "itunesUrl": "https://music.apple.com/il/album/%D7%94%D7%99%D7%99%D7%9C%D7%99%D7%92-single/6780467610?uo=4",
-      "itunesArtistName": "Sruli Broncher, Amiran Dvir & Mendy Twerski",
-      "releaseDate": "2026-06-16",
-      "releaseDatePrecision": "day",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/a6/cd/7da6cdee-1a47-dceb-3711-0d4a3d37aeb3/artwork.jpg/1000x1000bb.jpg",
-      "source": "itunes",
-      "confidence": "high",
-      "matchScore": 92,
-      "itunesWrapperType": "collection",
-      "itunesKind": null,
-      "trackCount": 1,
-      "primaryGenreName": "Pop"
     }
   ],
   "popularArtists": [
@@ -5138,8 +5054,8 @@
       "originalName": "מנדי הרשקוביץ",
       "channelId": "UC0u_NC9_qtrRsxYDY7J-r2w",
       "thumbnailUrl": "https://yt3.googleusercontent.com/FMw1S9d8CGEjCAuAkN7dYnqm7-cbJGHoyliKAiLyB6PTBCJUOQKwcYldelaKtrGMmx0qYe5NGvojrAo=w2880-h1200-p-l90-rj",
-      "monthlyListenersText": "43.3K",
-      "monthlyListeners": 43300,
+      "monthlyListenersText": "43.4K",
+      "monthlyListeners": 43400,
       "source": "youtube_music_artist_page"
     }
   ],
@@ -5193,22 +5109,6 @@
       "sourceRank": 3
     },
     {
-      "title": "אמן על הילדים",
-      "youtubeTitle": "אמן על הילדים",
-      "originalTitle": "אמן על הילדים",
-      "artistName": "חנן בן ארי",
-      "youtubeArtistName": "חנן בן ארי",
-      "originalArtistName": "חנן בן ארי",
-      "artistChannelId": "UCz4N_ARAr1VxGzXq_Xj850g",
-      "youtubeVideoId": "IoFY1CJGIIA",
-      "youtubeId": "IoFY1CJGIIA",
-      "artworkUrl": "https://yt3.googleusercontent.com/8BF4iTCzfXjpCE6Z9T3HeKWO-pXFIl76CAAVRjFM1rMUGQE50z7KhBzub4PLrIvZDpMg2mFP4bMrWTI=w120-h120-l90-rj",
-      "monthlyPlaysText": null,
-      "monthlyPlays": 365996,
-      "source": "youtube_music_artist_songs",
-      "sourceRank": 4
-    },
-    {
       "title": "השיבנו",
       "youtubeTitle": "השיבנו",
       "originalTitle": "השיבנו",
@@ -5219,6 +5119,22 @@
       "youtubeVideoId": "frGaI4QwM2g",
       "youtubeId": "frGaI4QwM2g",
       "artworkUrl": "https://yt3.googleusercontent.com/wzHKWNxKSwguMUfvFGLHB8c6dr09nPFJjLCQCK4xq6xljy5aP2wYPB5jcyCXfjvD3_OKqdlVr4hvh1Y=w120-h120-l90-rj",
+      "monthlyPlaysText": null,
+      "monthlyPlays": 365996,
+      "source": "youtube_music_artist_songs",
+      "sourceRank": 4
+    },
+    {
+      "title": "עטלף עיוור",
+      "youtubeTitle": "עטלף עיוור",
+      "originalTitle": "עטלף עיוור",
+      "artistName": "חנן בן ארי",
+      "youtubeArtistName": "חנן בן ארי",
+      "originalArtistName": "חנן בן ארי",
+      "artistChannelId": "UCz4N_ARAr1VxGzXq_Xj850g",
+      "youtubeVideoId": "QzLFwaUjDGk",
+      "youtubeId": "QzLFwaUjDGk",
+      "artworkUrl": "https://yt3.googleusercontent.com/_mgBLkDoOuDiQv8OS_xNup4xX-ZB47PsAwG4mi82ttXkgHe6ZAH5z_jon3HwjOgPn__vV9peSg7vycc=w120-h120-l90-rj",
       "monthlyPlaysText": null,
       "monthlyPlays": 365995,
       "source": "youtube_music_artist_songs",
@@ -5273,6 +5189,22 @@
       "sourceRank": 3
     },
     {
+      "title": "הלב שלי",
+      "youtubeTitle": "הלב שלי",
+      "originalTitle": "הלב שלי",
+      "artistName": "ישי ריבו",
+      "youtubeArtistName": "ישי ריבו",
+      "originalArtistName": "ישי ריבו",
+      "artistChannelId": "UCVYVQD6Qpuvo-Zg_jmjTrkw",
+      "youtubeVideoId": "JkYsKTKlN24",
+      "youtubeId": "JkYsKTKlN24",
+      "artworkUrl": "https://yt3.googleusercontent.com/JOzhCgQRS9KxShE0EAKEOTMfyvBK8AH50WHq_X8s9Tk05hTmghmuNizzPvD1JXhD1s412BcNMHZsFhBetQ=w120-h120-l90-rj",
+      "monthlyPlaysText": null,
+      "monthlyPlays": 358996,
+      "source": "youtube_music_artist_songs",
+      "sourceRank": 4
+    },
+    {
       "title": "סיבת הסיבות",
       "youtubeTitle": "סיבת הסיבות",
       "originalTitle": "סיבת הסיבות",
@@ -5283,22 +5215,6 @@
       "youtubeVideoId": "588lj0tTZOs",
       "youtubeId": "588lj0tTZOs",
       "artworkUrl": "https://yt3.googleusercontent.com/AOVtSvR4o9qOAf_EW9GnIsgEjnMAhxzlEp-EnSmHGCJ81Ohkp7yFjxkj73UlNJ96nsHU-kEfT8kYGno3=w120-h120-l90-rj",
-      "monthlyPlaysText": null,
-      "monthlyPlays": 358996,
-      "source": "youtube_music_artist_songs",
-      "sourceRank": 4
-    },
-    {
-      "title": "ניצחת איתי הכל בהופעה בבריכת הסולטן",
-      "youtubeTitle": "ניצחת איתי הכל בהופעה בבריכת הסולטן",
-      "originalTitle": "ניצחת איתי הכל בהופעה בבריכת הסולטן",
-      "artistName": "ישי ריבו",
-      "youtubeArtistName": "ישי ריבו",
-      "originalArtistName": "ישי ריבו",
-      "artistChannelId": "UCVYVQD6Qpuvo-Zg_jmjTrkw",
-      "youtubeVideoId": "UiwK553IfHQ",
-      "youtubeId": "UiwK553IfHQ",
-      "artworkUrl": "https://yt3.googleusercontent.com/CKJe6smSS_novbADSq7UHizH3ofOl0JNLHANgJjRc3WseHBBtdx8xkK1dFTcwqw4E4padqYsK4EyuJFg=w120-h120-l90-rj",
       "monthlyPlaysText": null,
       "monthlyPlays": 358995,
       "source": "youtube_music_artist_songs",
@@ -5566,8 +5482,8 @@
           "originalName": "מנדי הרשקוביץ",
           "channelId": "UC0u_NC9_qtrRsxYDY7J-r2w",
           "thumbnailUrl": "https://yt3.googleusercontent.com/FMw1S9d8CGEjCAuAkN7dYnqm7-cbJGHoyliKAiLyB6PTBCJUOQKwcYldelaKtrGMmx0qYe5NGvojrAo=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "43.3K",
-          "monthlyListeners": 43300,
+          "monthlyListenersText": "43.4K",
+          "monthlyListeners": 43400,
           "source": "allowed_artists_genres"
         },
         {
@@ -5885,9 +5801,9 @@
           "youtubeName": "אברומי וינברג",
           "originalName": "אברומי וינברג",
           "channelId": "UCNEXZL1sSgHu1OXOE4_-bbQ",
-          "thumbnailUrl": "https://yt3.googleusercontent.com/ZoYxX5jwupP7FicCapv3I-mYBwsXnlZ713UNZ0RMoOtn6zqqPZSVxicf5uQF_9G1miyIPRYaMhg=w785-h327-l90-rj-dcLXSQjzEH",
-          "monthlyListenersText": "7.93K",
-          "monthlyListeners": 7930,
+          "thumbnailUrl": "https://yt3.googleusercontent.com/-1qHQAVItkfhNuih6yTJSQ5b_ocy8koo273NJhdZb-ULo_KfFsltb6DBBxypIdLtHdK_FTto=w2083-h867-l90-rj-dcJVaYC6YI",
+          "monthlyListenersText": "7.94K",
+          "monthlyListeners": 7940,
           "source": "allowed_artists_genres"
         },
         {
@@ -5946,8 +5862,8 @@
           "originalName": "מקהלת פרחי מיאמי",
           "channelId": "UCqvfq2DsYvlpbE3NluT_Ieg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/vevohR-GvJEdeW8cmxrXgM5k25YRWiht0SMZPnTD-VTgMa-l1utdKGyomxRZOQEDT5TxVLRg97Mt9hwjIw=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "7.14K",
-          "monthlyListeners": 7140,
+          "monthlyListenersText": "7.15K",
+          "monthlyListeners": 7150,
           "source": "allowed_artists_genres"
         },
         {
@@ -6056,8 +5972,8 @@
           "originalName": "יידל ורדיגר",
           "channelId": "UCaVyEkSHaVO95koiBH5QYrQ",
           "thumbnailUrl": "https://yt3.googleusercontent.com/OeW_bTaWJI7xwzNqKB64ocYbjwQjmmhqjH_Ycy6yRlzgQAjshxbZ9Jojq_UUk48Qqirw00ZNseFEyA=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "5.8K",
-          "monthlyListeners": 5800,
+          "monthlyListenersText": "5.81K",
+          "monthlyListeners": 5810,
           "source": "allowed_artists_genres"
         },
         {
@@ -6066,8 +5982,8 @@
           "originalName": "רועי ידיד",
           "channelId": "UCtaEh2izW32PGedYtsrJ-kA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/JBPlkNQC75MTnkFW3rNj4gFKFy8lFcII4uQwtaMkvgEVqQPUQzooa_gk3xeiXsR8fIzCMIritoQ=w2880-h1200-l90-rj-dcqRWezZUK",
-          "monthlyListenersText": "5.73K",
-          "monthlyListeners": 5730,
+          "monthlyListenersText": "5.74K",
+          "monthlyListeners": 5740,
           "source": "allowed_artists_genres"
         },
         {
@@ -6126,8 +6042,8 @@
           "originalName": "אייבי רוטנברג",
           "channelId": "UCYf5FBxTr_WOGZ0bg0jAgpw",
           "thumbnailUrl": "https://yt3.ggpht.com/ytc/AIdro_nUXRKBadMWsWAh1tE7bjdsJTL0FpvOBs93W2Tt8VU=w720-h300-l90-rj-dcoWSCrSkI",
-          "monthlyListenersText": "4.47K",
-          "monthlyListeners": 4470,
+          "monthlyListenersText": "4.48K",
+          "monthlyListeners": 4480,
           "source": "allowed_artists_genres"
         },
         {
@@ -6236,8 +6152,8 @@
           "originalName": "יהודה גרין",
           "channelId": "UC6s2xUPyMS4ZbPBALr9MmcQ",
           "thumbnailUrl": "https://yt3.googleusercontent.com/vlhzYJB5fsjmINnAgBLkYfNzsAdliFRjgazF7gsO0vwevpgO9nfw4WwrAUbEuWkVT-Hj_lR1FCZ5SMEc=w1500-h625-p-l90-rj",
-          "monthlyListenersText": "2.65K",
-          "monthlyListeners": 2650,
+          "monthlyListenersText": "2.66K",
+          "monthlyListeners": 2660,
           "source": "allowed_artists_genres"
         },
         {
@@ -6246,8 +6162,8 @@
           "originalName": "אלי מרקוס",
           "channelId": "UCY5qvQNoawFipLxi_KZwFUg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/E4vZSmCdIfYAKTMc84MH4TLSXYkQ_UQZkqnR6gDJaApsHkaRf7EcATF-MyfKs0UyNdSZ-BKJPrVAG_hp=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "2.6K",
-          "monthlyListeners": 2600,
+          "monthlyListenersText": "2.59K",
+          "monthlyListeners": 2590,
           "source": "allowed_artists_genres"
         },
         {
@@ -6466,8 +6382,8 @@
           "originalName": "ישראל ורדיגר",
           "channelId": "UC0ltk59L9qeEN2YNBeshuLA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/nabhleRtbYQTZ7Mxc614IUgyRqF2mDFeXZUfD-Gr0cIbIH6BH6aR0nHe9CGhLPsupEBsVkVeNzA-vUzD=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "962",
-          "monthlyListeners": 962,
+          "monthlyListenersText": "961",
+          "monthlyListeners": 961,
           "source": "allowed_artists_genres"
         },
         {
@@ -6511,6 +6427,16 @@
           "source": "allowed_artists_genres"
         },
         {
+          "name": "צליל וזמר",
+          "youtubeName": "צליל וזמר",
+          "originalName": "צליל וזמר",
+          "channelId": "UCAPjT-v_5MLUUFra6tb-Pkg",
+          "thumbnailUrl": "https://yt3.googleusercontent.com/EobUPuXimrbIETpa4hFtV4DZ_0syj4ACOLpqOFUD9wChXrzLXFko7kFtKV_Uzg_pMebVdYEfCfLLIRvluw=w1400-h583-p-l90-rj",
+          "monthlyListenersText": "788",
+          "monthlyListeners": 788,
+          "source": "allowed_artists_genres"
+        },
+        {
           "name": "אברומי ברקו",
           "youtubeName": "אברומי ברקו",
           "originalName": "אברומי ברקו",
@@ -6518,16 +6444,6 @@
           "thumbnailUrl": "https://yt3.googleusercontent.com/Ele6nHm29SrD428FjrcoYpszGfp5hi2-iae4YNJyZ4jYRu_l6QnuSCV1GzAXTVVAcRIa2y7YZ9h-4LOP=w2880-h1200-p-l90-rj",
           "monthlyListenersText": "788",
           "monthlyListeners": 788,
-          "source": "allowed_artists_genres"
-        },
-        {
-          "name": "צליל וזמר",
-          "youtubeName": "צליל וזמר",
-          "originalName": "צליל וזמר",
-          "channelId": "UCAPjT-v_5MLUUFra6tb-Pkg",
-          "thumbnailUrl": "https://yt3.googleusercontent.com/EobUPuXimrbIETpa4hFtV4DZ_0syj4ACOLpqOFUD9wChXrzLXFko7kFtKV_Uzg_pMebVdYEfCfLLIRvluw=w1400-h583-p-l90-rj",
-          "monthlyListenersText": "786",
-          "monthlyListeners": 786,
           "source": "allowed_artists_genres"
         },
         {
@@ -6566,8 +6482,8 @@
           "originalName": "שלומי דאקס",
           "channelId": "UCv58Dafo6Yue5eve-Xcky0Q",
           "thumbnailUrl": "https://yt3.googleusercontent.com/OhHH7fYOSWAMPKkqXy47X9POH6dnAl5bc9Kc4cjUYkcSxrgN4UoylhvSzz9IL_bHjSj06p9tXDINGSM=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "651",
-          "monthlyListeners": 651,
+          "monthlyListenersText": "652",
+          "monthlyListeners": 652,
           "source": "allowed_artists_genres"
         },
         {
@@ -6576,8 +6492,8 @@
           "originalName": "Yossi Lauber",
           "channelId": "UCvsFJtayl0mj3sv3X7qecuQ",
           "thumbnailUrl": "https://yt3.googleusercontent.com/LBRuv3p6aYMgGM5CWS1Yjm5NUaWy61_9fm0GS4oIfnyQI3Tlo75SkFY1bh2i_h0O1UOgnnLZdAqISKZw9A=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "639",
-          "monthlyListeners": 639,
+          "monthlyListenersText": "640",
+          "monthlyListeners": 640,
           "source": "allowed_artists_genres"
         },
         {
@@ -6646,8 +6562,8 @@
           "originalName": "לייבי וידר",
           "channelId": "UC4LXfHVem0dsBLO_uMwpbXw",
           "thumbnailUrl": "https://yt3.googleusercontent.com/eNQDO7nEtyu-xIsD2eQEPuFJgxJEXyS1z1NtCb2n5tFM2TgeZ2Qwh-hMzHDez0tlmE9z59hcBw=w1884-h785-l90-rj-dcrSWWzhkK",
-          "monthlyListenersText": "485",
-          "monthlyListeners": 485,
+          "monthlyListenersText": "488",
+          "monthlyListeners": 488,
           "source": "allowed_artists_genres"
         },
         {
@@ -6706,8 +6622,8 @@
           "originalName": "מקהלת פרחי לונדון",
           "channelId": "UCpZAxl_lfqzZ56ortfjCQbg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/hMi1lyQ9jSkInptPUg52PNY9vj_kRSdmLryRCm4F1kFay0SHSIb8C-0c1_7ZnMayGtI8xP57OcjOMg4=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "305",
-          "monthlyListeners": 305,
+          "monthlyListenersText": "306",
+          "monthlyListeners": 306,
           "source": "allowed_artists_genres"
         },
         {
@@ -6716,8 +6632,8 @@
           "originalName": "יוני אליאב",
           "channelId": "UC-GfYOy3knA_Lz-k_kidrOA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/_1YWO1xjMhDpmAU54M5v2Myjp-2ASDXHHJ6VYW-QUbL_fR8C-ULAc7CKOdLIahuc0oq_e0ApReg10S0Z=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "298",
-          "monthlyListeners": 298,
+          "monthlyListenersText": "297",
+          "monthlyListeners": 297,
           "source": "allowed_artists_genres"
         },
         {
@@ -6746,8 +6662,8 @@
           "originalName": "ישי לפידות",
           "channelId": "UCKUqlCQkBMhBGIvZSj_DVWg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/GbFziNqngVE4duSpQMjVEX7L-Q3_DOnjkdqd2FIWE7kCUnTXRJi2ehIDt2IXLfFp6DIGOmOokA3Yon6B=w1425-h593-p-l90-rj",
-          "monthlyListenersText": "282",
-          "monthlyListeners": 282,
+          "monthlyListenersText": "283",
+          "monthlyListeners": 283,
           "source": "allowed_artists_genres"
         },
         {
@@ -6796,8 +6712,8 @@
           "originalName": "Yechiel Giniger",
           "channelId": "UC6J2dA6gWquS57eE6UlE7OQ",
           "thumbnailUrl": "https://yt3.googleusercontent.com/KJumurxxyiGI7a_oTUvTGA8LtW8E6i0DgzRe9W7VOFNMVuAUm7rEx2fCcEYS1I3gXQ-zR_IrNxM-q1M=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "230",
-          "monthlyListeners": 230,
+          "monthlyListenersText": "236",
+          "monthlyListeners": 236,
           "source": "allowed_artists_genres"
         },
         {
@@ -6836,8 +6752,8 @@
           "originalName": "צמד רעים",
           "channelId": "UCHaVz94rZbnTMN8if-mn34Q",
           "thumbnailUrl": "https://yt3.googleusercontent.com/EHb8cc1jjNQy2jbuL5HSSiGSaK8VBNWz-X2J1OsmnoO3tP2pC3t06ZMkDVTcsBLPgJDA3EkANzkBkgif=w1440-h600-p-l90-rj",
-          "monthlyListenersText": "180",
-          "monthlyListeners": 180,
+          "monthlyListenersText": "181",
+          "monthlyListeners": 181,
           "source": "allowed_artists_genres"
         },
         {
@@ -6846,8 +6762,8 @@
           "originalName": "מנדי גולדברג",
           "channelId": "UCZgmglzC29i40G3cBx15rPA",
           "thumbnailUrl": "https://yt3.ggpht.com/ytc/AIdro_lMYYbnujae7h33l6r1wced5UAi9E1LVEVcjWctlNdkjDQa=w1080-h450-l90-rj-dcpWOMjakF",
-          "monthlyListenersText": "176",
-          "monthlyListeners": 176,
+          "monthlyListenersText": "178",
+          "monthlyListeners": 178,
           "source": "allowed_artists_genres"
         },
         {
@@ -6866,8 +6782,8 @@
           "originalName": "בן-ציון שנקר",
           "channelId": "UCXiIJIaIx3lLxPKf1lJo8CA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/bXQQ2-LFvegDO2ev2yrnWzNHtHfxatUg3GRnGz1MXsiXVuKGf8Rwh27jqSD8NeMcyIGycgES_ikOpN8s=w1400-h583-p-l90-rj",
-          "monthlyListenersText": "164",
-          "monthlyListeners": 164,
+          "monthlyListenersText": "165",
+          "monthlyListeners": 165,
           "source": "allowed_artists_genres"
         },
         {
@@ -6945,7 +6861,7 @@
           "youtubeName": "יומי לואי",
           "originalName": "יומי לואי",
           "channelId": "UCJpfmMsU99sd21Z1ff7WJFw",
-          "thumbnailUrl": "https://yt3.googleusercontent.com/N84BLzc0GUvlrFAReJYiuvxagRceYdMA-5ltIjxLwDMQvLJcQK6yGj1yAxhEQfujtnQMcemvSAdbLsg=w2880-h1200-p-l90-rj",
+          "thumbnailUrl": "https://yt3.googleusercontent.com/lVtkyA8WVCfMrpcrZS6a6EDaJZKOin8ubW0idudJVkSwYWWMW-2Fb1SQn00VXvkRQY3VVoeGb7V7mW7vzg=w2880-h1200-p-l90-rj",
           "monthlyListenersText": "117",
           "monthlyListeners": 117,
           "source": "allowed_artists_genres"
@@ -7205,7 +7121,7 @@
           "youtubeName": "דודי לינקר",
           "originalName": "דודי לינקר",
           "channelId": "UCG6vpYRUikXKfA8raPSS3nw",
-          "thumbnailUrl": "https://yt3.googleusercontent.com/pd0UEVo6ziFDI8ZrsSw6AJWv0VICoM2PtZ0r1gpZj7GMwpuxW1_pX0IdoS2PbgWp_E2svx5_XEnRgXg=w1425-h593-p-l90-rj",
+          "thumbnailUrl": "https://yt3.googleusercontent.com/X2DMvnOyqelnuhSZZ2Oe9Yk5mgqzJ7Yfa-XEZgAqFjnrIcL1jEN1wo7YBxXGRnDJd0DaXOLSkAW48-lL=w1425-h593-p-l90-rj",
           "monthlyListenersText": "11",
           "monthlyListeners": 11,
           "source": "allowed_artists_genres"
@@ -7541,9 +7457,9 @@
           "youtubeName": "אברומי וינברג",
           "originalName": "אברומי וינברג",
           "channelId": "UCNEXZL1sSgHu1OXOE4_-bbQ",
-          "thumbnailUrl": "https://yt3.googleusercontent.com/ZoYxX5jwupP7FicCapv3I-mYBwsXnlZ713UNZ0RMoOtn6zqqPZSVxicf5uQF_9G1miyIPRYaMhg=w785-h327-l90-rj-dcLXSQjzEH",
-          "monthlyListenersText": "7.93K",
-          "monthlyListeners": 7930,
+          "thumbnailUrl": "https://yt3.googleusercontent.com/-1qHQAVItkfhNuih6yTJSQ5b_ocy8koo273NJhdZb-ULo_KfFsltb6DBBxypIdLtHdK_FTto=w2083-h867-l90-rj-dcJVaYC6YI",
+          "monthlyListenersText": "7.94K",
+          "monthlyListeners": 7940,
           "source": "allowed_artists_genres"
         },
         {
@@ -7552,8 +7468,8 @@
           "originalName": "רועי ידיד",
           "channelId": "UCtaEh2izW32PGedYtsrJ-kA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/JBPlkNQC75MTnkFW3rNj4gFKFy8lFcII4uQwtaMkvgEVqQPUQzooa_gk3xeiXsR8fIzCMIritoQ=w2880-h1200-l90-rj-dcqRWezZUK",
-          "monthlyListenersText": "5.73K",
-          "monthlyListeners": 5730,
+          "monthlyListenersText": "5.74K",
+          "monthlyListeners": 5740,
           "source": "allowed_artists_genres"
         },
         {
@@ -7582,8 +7498,8 @@
           "originalName": "אלחנן ענבל",
           "channelId": "UCw4uDtNqzKpA_FyBnbgAQhw",
           "thumbnailUrl": "https://yt3.googleusercontent.com/dKXaXxaX4tlfa41P7xicw6LXi4qmK1yD0PBLGsGEVHuqmGohskU6DlsiNsQIiCfv7GelaHOTwj4eZePi=w1425-h593-p-l90-rj",
-          "monthlyListenersText": "2.01K",
-          "monthlyListeners": 2009,
+          "monthlyListenersText": "2.02K",
+          "monthlyListeners": 2020,
           "source": "allowed_artists_genres"
         },
         {
@@ -7602,8 +7518,8 @@
           "originalName": "צמד רעים",
           "channelId": "UCHaVz94rZbnTMN8if-mn34Q",
           "thumbnailUrl": "https://yt3.googleusercontent.com/EHb8cc1jjNQy2jbuL5HSSiGSaK8VBNWz-X2J1OsmnoO3tP2pC3t06ZMkDVTcsBLPgJDA3EkANzkBkgif=w1440-h600-p-l90-rj",
-          "monthlyListenersText": "180",
-          "monthlyListeners": 180,
+          "monthlyListenersText": "181",
+          "monthlyListeners": 181,
           "source": "allowed_artists_genres"
         },
         {
@@ -7828,8 +7744,8 @@
           "originalName": "טל ועקנין",
           "channelId": "UCGgyx4Qm9_UB8URmvU6Ynfg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/Tz66zAmMRkSjo_Nw2HPgD5G1yPp721Wno-6kL8Dp1aAqz7g6yIq2fKhmxmgG5R76omJU9qqF=w910-h379-l90-rj-dcJTaaC54J",
-          "monthlyListenersText": "6.63K",
-          "monthlyListeners": 6630,
+          "monthlyListenersText": "6.64K",
+          "monthlyListeners": 6640,
           "source": "allowed_artists_genres"
         },
         {
@@ -8374,8 +8290,8 @@
           "originalName": "מקהלת פרחי מיאמי",
           "channelId": "UCqvfq2DsYvlpbE3NluT_Ieg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/vevohR-GvJEdeW8cmxrXgM5k25YRWiht0SMZPnTD-VTgMa-l1utdKGyomxRZOQEDT5TxVLRg97Mt9hwjIw=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "7.14K",
-          "monthlyListeners": 7140,
+          "monthlyListenersText": "7.15K",
+          "monthlyListeners": 7150,
           "source": "allowed_artists_genres"
         },
         {
@@ -8424,8 +8340,8 @@
           "originalName": "טל ועקנין",
           "channelId": "UCGgyx4Qm9_UB8URmvU6Ynfg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/Tz66zAmMRkSjo_Nw2HPgD5G1yPp721Wno-6kL8Dp1aAqz7g6yIq2fKhmxmgG5R76omJU9qqF=w910-h379-l90-rj-dcJTaaC54J",
-          "monthlyListenersText": "6.63K",
-          "monthlyListeners": 6630,
+          "monthlyListenersText": "6.64K",
+          "monthlyListeners": 6640,
           "source": "allowed_artists_genres"
         },
         {
@@ -8494,8 +8410,8 @@
           "originalName": "היום השמיני",
           "channelId": "UCw1oCoEMF_o65tpDHItwwUQ",
           "thumbnailUrl": "https://yt3.googleusercontent.com/kchDoLNrJXl5NxvMjZhfwIv16-mt8Kc2HbV1W-T51uuvKj097pOESxYtqMQEWSMsLtI3Stl00i4nJhw=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "4.73K",
-          "monthlyListeners": 4730,
+          "monthlyListenersText": "4.74K",
+          "monthlyListeners": 4740,
           "source": "allowed_artists_genres"
         },
         {
@@ -8534,8 +8450,8 @@
           "originalName": "אלי מרקוס",
           "channelId": "UCY5qvQNoawFipLxi_KZwFUg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/E4vZSmCdIfYAKTMc84MH4TLSXYkQ_UQZkqnR6gDJaApsHkaRf7EcATF-MyfKs0UyNdSZ-BKJPrVAG_hp=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "2.6K",
-          "monthlyListeners": 2600,
+          "monthlyListenersText": "2.59K",
+          "monthlyListeners": 2590,
           "source": "allowed_artists_genres"
         },
         {
@@ -8624,8 +8540,8 @@
           "originalName": "יוני אליאב",
           "channelId": "UC-GfYOy3knA_Lz-k_kidrOA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/_1YWO1xjMhDpmAU54M5v2Myjp-2ASDXHHJ6VYW-QUbL_fR8C-ULAc7CKOdLIahuc0oq_e0ApReg10S0Z=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "298",
-          "monthlyListeners": 298,
+          "monthlyListenersText": "297",
+          "monthlyListeners": 297,
           "source": "allowed_artists_genres"
         },
         {
@@ -8634,8 +8550,8 @@
           "originalName": "ישי לפידות",
           "channelId": "UCKUqlCQkBMhBGIvZSj_DVWg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/GbFziNqngVE4duSpQMjVEX7L-Q3_DOnjkdqd2FIWE7kCUnTXRJi2ehIDt2IXLfFp6DIGOmOokA3Yon6B=w1425-h593-p-l90-rj",
-          "monthlyListenersText": "282",
-          "monthlyListeners": 282,
+          "monthlyListenersText": "283",
+          "monthlyListeners": 283,
           "source": "allowed_artists_genres"
         },
         {
@@ -8860,8 +8776,8 @@
           "originalName": "היום השמיני",
           "channelId": "UCw1oCoEMF_o65tpDHItwwUQ",
           "thumbnailUrl": "https://yt3.googleusercontent.com/kchDoLNrJXl5NxvMjZhfwIv16-mt8Kc2HbV1W-T51uuvKj097pOESxYtqMQEWSMsLtI3Stl00i4nJhw=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "4.73K",
-          "monthlyListeners": 4730,
+          "monthlyListenersText": "4.74K",
+          "monthlyListeners": 4740,
           "source": "allowed_artists_genres"
         },
         {
@@ -8940,8 +8856,8 @@
           "originalName": "אלחנן ענבל",
           "channelId": "UCw4uDtNqzKpA_FyBnbgAQhw",
           "thumbnailUrl": "https://yt3.googleusercontent.com/dKXaXxaX4tlfa41P7xicw6LXi4qmK1yD0PBLGsGEVHuqmGohskU6DlsiNsQIiCfv7GelaHOTwj4eZePi=w1425-h593-p-l90-rj",
-          "monthlyListenersText": "2.01K",
-          "monthlyListeners": 2009,
+          "monthlyListenersText": "2.02K",
+          "monthlyListeners": 2020,
           "source": "allowed_artists_genres"
         },
         {
@@ -8980,8 +8896,8 @@
           "originalName": "עדי רן",
           "channelId": "UCENpFg4g22Ore8X3TQNkU7Q",
           "thumbnailUrl": "https://yt3.googleusercontent.com/w1lkv6BQ7DRseVMOuC8zIpqbDtOWpfLphz1OIetTeH-yYd3Vy37ZX34lzbjk3IRMQ6SgczSoCaNVnyC33A=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "967",
-          "monthlyListeners": 967,
+          "monthlyListenersText": "968",
+          "monthlyListeners": 968,
           "source": "allowed_artists_genres"
         },
         {
@@ -9216,8 +9132,8 @@
           "originalName": "Gershi Uri",
           "channelId": "UC_qExX7xRD8cltx_UxzABgg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/YEnphQFuOUEIVdkqy_LTiX6JS-YshOZ7aOxhvpZyZg6Vi-Iw0G8-wL4gFPoODOQ78_b9a-88cQ=w800-h333-l90-rj-dcpUWUzaEI",
-          "monthlyListenersText": "1.77K",
-          "monthlyListeners": 1770,
+          "monthlyListenersText": "1.76K",
+          "monthlyListeners": 1760,
           "source": "allowed_artists_genres"
         },
         {
@@ -9246,8 +9162,8 @@
           "originalName": "DJ Farbreng",
           "channelId": "UCfWRyQLkrtC0G3sG001vq8A",
           "thumbnailUrl": "https://yt3.googleusercontent.com/oR3KM7TZ1PeX-G6RY__UhInXGRwJJnnnxZk-o1f3sjK0Nf_MaArztuZh7YUviX8epcH_EEChroAtNSAb=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "433",
-          "monthlyListeners": 433,
+          "monthlyListenersText": "434",
+          "monthlyListeners": 434,
           "source": "allowed_artists_genres"
         },
         {
@@ -9256,8 +9172,8 @@
           "originalName": "Akiva Nachman",
           "channelId": "UCSVYEizHEvWD06KQULD9ELA",
           "thumbnailUrl": "https://yt3.googleusercontent.com/mHPTP5Sl7l5h1vpfwDdNemkMUgK4OaSxfnO3cK9xHj1TnbDqH7bH7uOG8Yd-sr9Ad5bm4nai4A=w1217-h507-l90-rj-dclXSOKbIH",
-          "monthlyListenersText": "387",
-          "monthlyListeners": 387,
+          "monthlyListenersText": "388",
+          "monthlyListeners": 388,
           "source": "allowed_artists_genres"
         },
         {
@@ -9266,8 +9182,8 @@
           "originalName": "Chaim Ghoori",
           "channelId": "UCpVWl-kIG3gxILLJKiztyeg",
           "thumbnailUrl": "https://yt3.googleusercontent.com/Li8aRip4N3ikCrRu_jdJkLTLvUPMXZLfEokrFhczLG89k3a1vBs0lms-phVOV2hSnHpsBAVX3w=w842-h350-l90-rj-dcDXKKprIG",
-          "monthlyListenersText": "355",
-          "monthlyListeners": 355,
+          "monthlyListenersText": "357",
+          "monthlyListeners": 357,
           "source": "allowed_artists_genres"
         },
         {
@@ -9296,8 +9212,8 @@
           "originalName": "Chilly Wagschal",
           "channelId": "UC6GkDMwcnMARhSxpKCSbKhQ",
           "thumbnailUrl": "https://yt3.googleusercontent.com/nR2JGH_iZEZJ9r269r5zQUJFXmSPnCNwOeOOdWzIKB6cw4l5HqChjeovXN0CquxMCTiCQQhy7uPeJ_A=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "139",
-          "monthlyListeners": 139,
+          "monthlyListenersText": "140",
+          "monthlyListeners": 140,
           "source": "allowed_artists_genres"
         },
         {
@@ -9306,8 +9222,8 @@
           "originalName": "Hershy Bleich",
           "channelId": "UCrzQywDiC4IhlNePUI-x_rw",
           "thumbnailUrl": "https://yt3.googleusercontent.com/tYqZ24RGeJlb4KHOLAG6UPq0tdGb0G-dAX-jZTvJz2S0ltvbOPQmTHMD6NoFbVdJchato1ey2FIP1MZKUQ=w2880-h1200-p-l90-rj",
-          "monthlyListenersText": "115",
-          "monthlyListeners": 115,
+          "monthlyListenersText": "116",
+          "monthlyListeners": 116,
           "source": "allowed_artists_genres"
         },
         {
