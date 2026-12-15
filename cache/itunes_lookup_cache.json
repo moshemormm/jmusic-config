@@ -183363,5 +183363,41 @@
       "releaseDate": "2026-12-13T08:00:00Z",
       "primaryGenreName": "Singer/Songwriter"
     }
+  ],
+  "{\"aliases\": [\"יומי לואי\", \"Yomi Louie\", \"iomi loi\", \"iomi loy\", \"iomi lui\", \"iomi luy\"], \"country\": \"IL\", \"expectedType\": \"SINGLE\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"Ki Lo Ezovcho\"}": [],
+  "{\"aliases\": [\"נפתלי בלומנטל\", \"Naftali Blumenthal\", \"naftali blomntl\", \"naftali blumntl\", \"naftali blvmntl\", \"naftali blwmntl\"], \"country\": \"IL\", \"expectedType\": \"SINGLE\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"Hiney Lo Yanum\"}": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1046344892,
+      "collectionId": 6846904226,
+      "trackId": 6846904227,
+      "artistName": "Naftali Blumenthal",
+      "collectionName": "Hiney Lo Yanum - Single",
+      "trackName": "Hiney Lo Yanum",
+      "collectionCensoredName": "Hiney Lo Yanum - Single",
+      "trackCensoredName": "Hiney Lo Yanum",
+      "artistViewUrl": "https://music.apple.com/il/artist/naftali-blumenthal/1046344892?uo=4",
+      "collectionViewUrl": "https://music.apple.com/il/album/hiney-lo-yanum/6846904226?i=6846904227&uo=4",
+      "trackViewUrl": "https://music.apple.com/il/album/hiney-lo-yanum/6846904226?i=6846904227&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/b6/4b/5db64bca-3495-90fd-f91c-776ab0c6caac/mzaf_14488859821110976865.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/98/21/53982110-5f8e-da59-1aec-f95e7d7f0431/artwork.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/98/21/53982110-5f8e-da59-1aec-f95e7d7f0431/artwork.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/98/21/53982110-5f8e-da59-1aec-f95e7d7f0431/artwork.jpg/100x100bb.jpg",
+      "collectionPrice": 3.9,
+      "trackPrice": 3.9,
+      "releaseDate": "2026-12-14T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 180478,
+      "country": "ISR",
+      "currency": "ILS",
+      "primaryGenreName": "Worldwide",
+      "isStreamable": true
+    }
   ]
 }
