@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:56:06.195619+00:00",
+  "generatedAt": "2026-12-17T07:51:21.798279+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -42,22 +42,22 @@
     "alternative",
     "american_pop"
   ],
-  "youtubeAlbumDrilldownReads": 3,
+  "youtubeAlbumDrilldownReads": 0,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 24,
+  "itunesNetworkReads": 13,
   "itunesCacheHits": 1441,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
-  "itemsSkippedNoItunesCandidate": 279,
-  "itemsSkippedWeakItunesCandidate": 57,
-  "itemsSkippedMissingItunesReleaseDate": 23,
-  "itemsSkippedOldRelease": 896,
-  "itemsGeneratedBeforeDedupe": 190,
-  "itemsGeneratedAfterDedupe": 175,
-  "albumsGeneratedAfterDedupe": 17,
-  "singlesGeneratedAfterDedupe": 158,
+  "itemsSkippedNoItunesCandidate": 280,
+  "itemsSkippedWeakItunesCandidate": 58,
+  "itemsSkippedMissingItunesReleaseDate": 24,
+  "itemsSkippedOldRelease": 895,
+  "itemsGeneratedBeforeDedupe": 188,
+  "itemsGeneratedAfterDedupe": 174,
+  "albumsGeneratedAfterDedupe": 18,
+  "singlesGeneratedAfterDedupe": 156,
   "artistsWithAutoAliases": [
     {
       "artistName": "אבי אילסון",
@@ -4126,6 +4126,32 @@
         "leizr luyd",
         "leizr luid"
       ],
+      "title": "See You Smile (Acoustic )",
+      "expectedType": "SINGLE",
+      "bestScore": 24,
+      "details": {
+        "titleScore": 0,
+        "artistScore": 18,
+        "artistGatePassed": false,
+        "titleGatePassed": false,
+        "candidateTitle": "The Hunger Games: Mockingjay, Pt. 1 (Original Motion Picture Soundtrack)",
+        "candidateArtist": "Major Lazer",
+        "wrapperType": "track",
+        "kind": "song",
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
+      "artistName": "לייזר לויד",
+      "artistChannelId": "UC5KW-xg23asJAA5PTezyzzQ",
+      "aliasesUsed": [
+        "לייזר לויד",
+        "Laser Lloyd",
+        "leizr loyd",
+        "leizr loid",
+        "leizr luyd",
+        "leizr luid"
+      ],
       "title": "Land Of Dreams",
       "expectedType": "SINGLE",
       "bestScore": 24,
@@ -4875,8 +4901,8 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwjH"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwjc"
     }
   ],
-  "completedAt": "2026-12-16T13:05:34.597400+00:00"
+  "completedAt": "2026-12-17T07:59:48.693546+00:00"
 }
