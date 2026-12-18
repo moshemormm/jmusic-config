@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:51:21.798279+00:00",
+  "generatedAt": "2026-12-18T07:25:45.146060+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -27,8 +27,8 @@
   "artistNetworkReads": 284,
   "artistReadErrors": 2,
   "youtubeExpandErrors": 0,
-  "youtubeAlbumSourceItems": 547,
-  "youtubeSingleSourceItems": 898,
+  "youtubeAlbumSourceItems": 548,
+  "youtubeSingleSourceItems": 899,
   "youtubePopularSongSourceItems": 1199,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
@@ -42,18 +42,18 @@
     "alternative",
     "american_pop"
   ],
-  "youtubeAlbumDrilldownReads": 0,
+  "youtubeAlbumDrilldownReads": 1,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 13,
-  "itunesCacheHits": 1441,
+  "itunesNetworkReads": 24,
+  "itunesCacheHits": 1443,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
-  "itemsSkippedNoItunesCandidate": 280,
+  "itemsSkippedNoItunesCandidate": 279,
   "itemsSkippedWeakItunesCandidate": 58,
   "itemsSkippedMissingItunesReleaseDate": 24,
-  "itemsSkippedOldRelease": 895,
+  "itemsSkippedOldRelease": 898,
   "itemsGeneratedBeforeDedupe": 188,
   "itemsGeneratedAfterDedupe": 174,
   "albumsGeneratedAfterDedupe": 18,
@@ -4901,8 +4901,8 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwjc"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwj5"
     }
   ],
-  "completedAt": "2026-12-17T07:59:48.693546+00:00"
+  "completedAt": "2026-12-18T07:34:53.942920+00:00"
 }
