@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:25:45.146060+00:00",
+  "generatedAt": "2026-12-19T07:07:02.632209+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -29,7 +29,7 @@
   "youtubeExpandErrors": 0,
   "youtubeAlbumSourceItems": 548,
   "youtubeSingleSourceItems": 899,
-  "youtubePopularSongSourceItems": 1199,
+  "youtubePopularSongSourceItems": 1200,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 6,
@@ -42,10 +42,10 @@
     "alternative",
     "american_pop"
   ],
-  "youtubeAlbumDrilldownReads": 1,
+  "youtubeAlbumDrilldownReads": 0,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 24,
-  "itunesCacheHits": 1443,
+  "itunesNetworkReads": 0,
+  "itunesCacheHits": 1447,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
@@ -53,11 +53,11 @@
   "itemsSkippedNoItunesCandidate": 279,
   "itemsSkippedWeakItunesCandidate": 58,
   "itemsSkippedMissingItunesReleaseDate": 24,
-  "itemsSkippedOldRelease": 898,
-  "itemsGeneratedBeforeDedupe": 188,
-  "itemsGeneratedAfterDedupe": 174,
+  "itemsSkippedOldRelease": 899,
+  "itemsGeneratedBeforeDedupe": 187,
+  "itemsGeneratedAfterDedupe": 173,
   "albumsGeneratedAfterDedupe": 18,
-  "singlesGeneratedAfterDedupe": 156,
+  "singlesGeneratedAfterDedupe": 155,
   "artistsWithAutoAliases": [
     {
       "artistName": "אבי אילסון",
@@ -4901,8 +4901,8 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwj5"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwi1"
     }
   ],
-  "completedAt": "2026-12-18T07:34:53.942920+00:00"
+  "completedAt": "2026-12-19T07:14:42.548286+00:00"
 }
