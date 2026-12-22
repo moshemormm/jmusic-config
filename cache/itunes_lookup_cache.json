@@ -184272,5 +184272,42 @@
       "primaryGenreName": "Israeli",
       "isStreamable": true
     }
-  ]
+  ],
+  "{\"aliases\": [\"TYH Boys\"], \"country\": \"IL\", \"expectedType\": \"SINGLE\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"OOF\"}": [],
+  "{\"aliases\": [\"Thank You Hashem\"], \"country\": \"IL\", \"expectedType\": \"SINGLE\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"OOF\"}": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1456046861,
+      "collectionId": 6850440648,
+      "trackId": 6850441009,
+      "artistName": "Thank You Hashem & Sochi Majeski",
+      "collectionName": "OOF - Single",
+      "trackName": "OOF",
+      "collectionCensoredName": "OOF - Single",
+      "trackCensoredName": "OOF",
+      "artistViewUrl": "https://music.apple.com/il/artist/thank-you-hashem/1456046861?uo=4",
+      "collectionViewUrl": "https://music.apple.com/il/album/oof/6850440648?i=6850441009&uo=4",
+      "trackViewUrl": "https://music.apple.com/il/album/oof/6850440648?i=6850441009&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/c3/9a/ebc39ac8-2cc3-100e-b4ce-be075125251d/mzaf_4636386912512961980.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/33/b1/7b33b1b1-b04c-5c97-b582-8c21b479a2a3/artwork.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/33/b1/7b33b1b1-b04c-5c97-b582-8c21b479a2a3/artwork.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/33/b1/7b33b1b1-b04c-5c97-b582-8c21b479a2a3/artwork.jpg/100x100bb.jpg",
+      "collectionPrice": 2.9,
+      "trackPrice": 2.9,
+      "releaseDate": "2026-12-21T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 171350,
+      "country": "ISR",
+      "currency": "ILS",
+      "primaryGenreName": "Pop",
+      "isStreamable": true
+    }
+  ],
+  "{\"aliases\": [\"אלי שוובל\", \"Eli Shovel\", \"eli shoobl\", \"eli shoovl\", \"eli shoubl\", \"eli shouvl\"], \"country\": \"IL\", \"expectedType\": \"SINGLE\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"Uvney (Acapella)\"}": []
 }
