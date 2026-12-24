@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:57:59.306558+00:00",
+  "generatedAt": "2026-12-24T07:58:01.858146+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -24,16 +24,16 @@
   "itunes429SleepSeconds": 90,
   "itunesMaxRetries": 2,
   "maxItunesLookupsTotal": 1000,
-  "artistNetworkReads": 284,
-  "artistReadErrors": 2,
+  "artistNetworkReads": 283,
+  "artistReadErrors": 3,
   "youtubeExpandErrors": 0,
-  "youtubeAlbumSourceItems": 549,
+  "youtubeAlbumSourceItems": 548,
   "youtubeSingleSourceItems": 899,
-  "youtubePopularSongSourceItems": 1200,
+  "youtubePopularSongSourceItems": 1198,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 6,
-  "artistGenreArtistsGenerated": 384,
+  "artistGenreArtistsGenerated": 382,
   "supportedGenres": [
     "hasidic",
     "israeli",
@@ -42,10 +42,10 @@
     "alternative",
     "american_pop"
   ],
-  "youtubeAlbumDrilldownReads": 2,
+  "youtubeAlbumDrilldownReads": 3,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 24,
-  "itunesCacheHits": 1444,
+  "itunesNetworkReads": 21,
+  "itunesCacheHits": 1443,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
@@ -53,11 +53,11 @@
   "itemsSkippedNoItunesCandidate": 281,
   "itemsSkippedWeakItunesCandidate": 58,
   "itemsSkippedMissingItunesReleaseDate": 24,
-  "itemsSkippedOldRelease": 900,
-  "itemsGeneratedBeforeDedupe": 185,
-  "itemsGeneratedAfterDedupe": 171,
-  "albumsGeneratedAfterDedupe": 19,
-  "singlesGeneratedAfterDedupe": 152,
+  "itemsSkippedOldRelease": 896,
+  "itemsGeneratedBeforeDedupe": 188,
+  "itemsGeneratedAfterDedupe": 174,
+  "albumsGeneratedAfterDedupe": 20,
+  "singlesGeneratedAfterDedupe": 154,
   "artistsWithAutoAliases": [
     {
       "artistName": "אבי אילסון",
@@ -4904,10 +4904,16 @@
     },
     {
       "type": "artist_read_failed",
+      "artistName": "דב שורין",
+      "artistChannelId": "UC8t3mgq12GZzBCXW81SJhbg",
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CBEQ8JMBGAEiEwiV"
+    },
+    {
+      "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwjH"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwjt"
     }
   ],
-  "completedAt": "2026-12-23T08:07:33.167412+00:00"
+  "completedAt": "2026-12-24T08:07:02.189125+00:00"
 }
