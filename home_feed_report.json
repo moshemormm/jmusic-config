@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:15:00.676887+00:00",
+  "generatedAt": "2026-12-26T07:54:06.285371+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -26,10 +26,10 @@
   "maxItunesLookupsTotal": 1000,
   "artistNetworkReads": 284,
   "artistReadErrors": 2,
-  "youtubeExpandErrors": 0,
-  "youtubeAlbumSourceItems": 550,
+  "youtubeExpandErrors": 1,
+  "youtubeAlbumSourceItems": 551,
   "youtubeSingleSourceItems": 899,
-  "youtubePopularSongSourceItems": 1200,
+  "youtubePopularSongSourceItems": 1203,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 6,
@@ -42,22 +42,22 @@
     "alternative",
     "american_pop"
   ],
-  "youtubeAlbumDrilldownReads": 1,
+  "youtubeAlbumDrilldownReads": 4,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 24,
+  "itunesNetworkReads": 27,
   "itunesCacheHits": 1445,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
-  "itemsSkippedNoItunesCandidate": 282,
-  "itemsSkippedWeakItunesCandidate": 58,
+  "itemsSkippedNoItunesCandidate": 279,
+  "itemsSkippedWeakItunesCandidate": 57,
   "itemsSkippedMissingItunesReleaseDate": 24,
-  "itemsSkippedOldRelease": 897,
-  "itemsGeneratedBeforeDedupe": 188,
-  "itemsGeneratedAfterDedupe": 174,
+  "itemsSkippedOldRelease": 900,
+  "itemsGeneratedBeforeDedupe": 190,
+  "itemsGeneratedAfterDedupe": 176,
   "albumsGeneratedAfterDedupe": 20,
-  "singlesGeneratedAfterDedupe": 154,
+  "singlesGeneratedAfterDedupe": 156,
   "artistsWithAutoAliases": [
     {
       "artistName": "אבי אילסון",
@@ -4791,32 +4791,6 @@
       }
     },
     {
-      "artistName": "צליל וזמר",
-      "artistChannelId": "UCAPjT-v_5MLUUFra6tb-Pkg",
-      "aliasesUsed": [
-        "צליל וזמר",
-        "Sound and singer",
-        "tzlil ozmr",
-        "tzlil ozmer",
-        "tzlil uzmr",
-        "tzlil uzmer"
-      ],
-      "title": "Volume 2",
-      "expectedType": "ALBUM",
-      "bestScore": 6,
-      "details": {
-        "titleScore": 0,
-        "artistScore": 0,
-        "artistGatePassed": false,
-        "titleGatePassed": false,
-        "candidateTitle": "A Rush of Blood to the Head",
-        "candidateArtist": "Coldplay",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
       "artistName": "שמוליק קליין",
       "artistChannelId": "UCDL3ZI-bidleJqCdmLFgsCw",
       "aliasesUsed": [
@@ -4903,11 +4877,17 @@
       "message": "'musicImmersiveHeaderRenderer'"
     },
     {
+      "type": "youtube_expand_failed",
+      "artistChannelId": "UCtzGTGyCz_k0ZXMCZ1u_tkQ",
+      "category": "albums",
+      "message": "\"Unable to find 'header' using path ['contents', 'singleColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'header', 'musicSideAlignedItemRenderer', 'endItems', 0, 'musicSortFilterButtonRenderer', 'menu', 'musicMultiSelectMenuRenderer', 'options'] on {'contents"
+    },
+    {
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwiW"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwib"
     }
   ],
-  "completedAt": "2026-12-25T08:24:23.696760+00:00"
+  "completedAt": "2026-12-26T08:03:57.381998+00:00"
 }
