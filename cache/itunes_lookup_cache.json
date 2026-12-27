@@ -185076,5 +185076,40 @@
       "releaseDate": "2018-01-31T08:00:00Z",
       "primaryGenreName": "Worldwide"
     }
+  ],
+  "{\"aliases\": [\"מנחם לוי\", \"Menachem Levy\", \"mnchm loy\", \"mnchm loi\", \"mnchm luy\", \"mnchm lui\"], \"country\": \"IL\", \"expectedType\": \"SINGLE\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"תְּפִלַּת הָאֻמָּה הַיִּשְׂרְאֵלִית\"}": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1540509030,
+      "collectionId": 6852169266,
+      "trackId": 6852169267,
+      "artistName": "מנחם לוי",
+      "collectionName": "תְּפִלַּת הָאֻמָּה הַיִּשְׂרְאֵלִית - Single",
+      "trackName": "תְּפִלַּת הָאֻמָּה הַיִּשְׂרְאֵלִית",
+      "collectionCensoredName": "תְּפִלַּת הָאֻמָּה הַיִּשְׂרְאֵלִית - Single",
+      "trackCensoredName": "תְּפִלַּת הָאֻמָּה הַיִּשְׂרְאֵלִית",
+      "artistViewUrl": "https://music.apple.com/il/artist/%D7%9E%D7%A0%D7%97%D7%9D-%D7%9C%D7%95%D7%99/1540509030?uo=4",
+      "collectionViewUrl": "https://music.apple.com/il/album/%D7%AA-%D7%A4-%D7%9C-%D7%AA-%D7%94-%D7%90-%D7%9E-%D7%94-%D7%94-%D7%99-%D7%A9-%D7%A8-%D7%90-%D7%9C-%D7%99%D7%AA/6852169266?i=6852169267&uo=4",
+      "trackViewUrl": "https://music.apple.com/il/album/%D7%AA-%D7%A4-%D7%9C-%D7%AA-%D7%94-%D7%90-%D7%9E-%D7%94-%D7%94-%D7%99-%D7%A9-%D7%A8-%D7%90-%D7%9C-%D7%99%D7%AA/6852169266?i=6852169267&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/4b/13/984b13c5-903d-16ba-1876-c47d38dd51bc/mzaf_15794003628790983479.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/78/80/667880e5-4ad8-acde-c39f-96961017d228/artwork.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/78/80/667880e5-4ad8-acde-c39f-96961017d228/artwork.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/78/80/667880e5-4ad8-acde-c39f-96961017d228/artwork.jpg/100x100bb.jpg",
+      "collectionPrice": 2.9,
+      "trackPrice": 2.9,
+      "releaseDate": "2026-12-25T08:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 252400,
+      "country": "ISR",
+      "currency": "ILS",
+      "primaryGenreName": "Worldwide",
+      "isStreamable": true
+    }
   ]
 }

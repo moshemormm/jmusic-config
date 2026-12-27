@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:54:06.285371+00:00",
+  "generatedAt": "2026-12-27T07:54:33.983228+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -26,10 +26,10 @@
   "maxItunesLookupsTotal": 1000,
   "artistNetworkReads": 284,
   "artistReadErrors": 2,
-  "youtubeExpandErrors": 1,
-  "youtubeAlbumSourceItems": 551,
+  "youtubeExpandErrors": 0,
+  "youtubeAlbumSourceItems": 543,
   "youtubeSingleSourceItems": 899,
-  "youtubePopularSongSourceItems": 1203,
+  "youtubePopularSongSourceItems": 1202,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 6,
@@ -42,22 +42,22 @@
     "alternative",
     "american_pop"
   ],
-  "youtubeAlbumDrilldownReads": 4,
+  "youtubeAlbumDrilldownReads": 1,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 27,
-  "itunesCacheHits": 1445,
+  "itunesNetworkReads": 6,
+  "itunesCacheHits": 1441,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
-  "itemsSkippedNoItunesCandidate": 279,
+  "itemsSkippedNoItunesCandidate": 281,
   "itemsSkippedWeakItunesCandidate": 57,
   "itemsSkippedMissingItunesReleaseDate": 24,
-  "itemsSkippedOldRelease": 900,
-  "itemsGeneratedBeforeDedupe": 190,
-  "itemsGeneratedAfterDedupe": 176,
+  "itemsSkippedOldRelease": 893,
+  "itemsGeneratedBeforeDedupe": 187,
+  "itemsGeneratedAfterDedupe": 173,
   "albumsGeneratedAfterDedupe": 20,
-  "singlesGeneratedAfterDedupe": 156,
+  "singlesGeneratedAfterDedupe": 153,
   "artistsWithAutoAliases": [
     {
       "artistName": "אבי אילסון",
@@ -4877,17 +4877,11 @@
       "message": "'musicImmersiveHeaderRenderer'"
     },
     {
-      "type": "youtube_expand_failed",
-      "artistChannelId": "UCtzGTGyCz_k0ZXMCZ1u_tkQ",
-      "category": "albums",
-      "message": "\"Unable to find 'header' using path ['contents', 'singleColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'header', 'musicSideAlignedItemRenderer', 'endItems', 0, 'musicSortFilterButtonRenderer', 'menu', 'musicMultiSelectMenuRenderer', 'options'] on {'contents"
-    },
-    {
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwib"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwiH"
     }
   ],
-  "completedAt": "2026-12-26T08:03:57.381998+00:00"
+  "completedAt": "2026-12-27T08:02:58.567459+00:00"
 }
