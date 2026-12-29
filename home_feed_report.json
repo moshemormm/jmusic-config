@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:56:10.470876+00:00",
+  "generatedAt": "2026-12-29T08:53:36.122783+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -28,8 +28,8 @@
   "artistReadErrors": 2,
   "youtubeExpandErrors": 0,
   "youtubeAlbumSourceItems": 550,
-  "youtubeSingleSourceItems": 899,
-  "youtubePopularSongSourceItems": 1203,
+  "youtubeSingleSourceItems": 896,
+  "youtubePopularSongSourceItems": 1201,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 6,
@@ -44,20 +44,20 @@
   ],
   "youtubeAlbumDrilldownReads": 0,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 0,
-  "itunesCacheHits": 1449,
+  "itunesNetworkReads": 12,
+  "itunesCacheHits": 1444,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
   "itemsSkippedNoItunesCandidate": 282,
-  "itemsSkippedWeakItunesCandidate": 58,
+  "itemsSkippedWeakItunesCandidate": 54,
   "itemsSkippedMissingItunesReleaseDate": 24,
-  "itemsSkippedOldRelease": 898,
-  "itemsGeneratedBeforeDedupe": 187,
-  "itemsGeneratedAfterDedupe": 173,
-  "albumsGeneratedAfterDedupe": 20,
-  "singlesGeneratedAfterDedupe": 153,
+  "itemsSkippedOldRelease": 902,
+  "itemsGeneratedBeforeDedupe": 184,
+  "itemsGeneratedAfterDedupe": 170,
+  "albumsGeneratedAfterDedupe": 19,
+  "singlesGeneratedAfterDedupe": 151,
   "artistsWithAutoAliases": [
     {
       "artistName": "אבי אילסון",
@@ -3731,32 +3731,6 @@
       }
     },
     {
-      "artistName": "בריו חקשור",
-      "artistChannelId": "UCbNw7jFjyhP7OY0IT2OUnIQ",
-      "aliasesUsed": [
-        "בריו חקשור",
-        "Rio Hekchor",
-        "brio chkshor",
-        "brio chkshur",
-        "brio chkshvr",
-        "brio chkshwr"
-      ],
-      "title": "בריו 2",
-      "expectedType": "ALBUM",
-      "bestScore": 68,
-      "details": {
-        "titleScore": 38,
-        "artistScore": 24,
-        "artistGatePassed": true,
-        "titleGatePassed": true,
-        "candidateTitle": "Baryo, Vol. 2",
-        "candidateArtist": "Baryo Hakshur",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
       "artistName": "היום השמיני",
       "artistChannelId": "UCw1oCoEMF_o65tpDHItwwUQ",
       "aliasesUsed": [
@@ -4443,7 +4417,7 @@
         "mkhlt shyrh",
         "mkhlt shyr"
       ],
-      "title": "Raneni (רננו)",
+      "title": "Kol Dodi Dofeik (קול דודי דופק)",
       "expectedType": "SINGLE",
       "bestScore": 75,
       "details": {
@@ -4451,86 +4425,8 @@
         "artistScore": 20,
         "artistGatePassed": false,
         "titleGatePassed": true,
-        "candidateTitle": "Raneni (רננו) - Single",
-        "candidateArtist": "Shaya Lebron, Mendy Hershkowitz Band & The Shira Choir",
-        "wrapperType": "track",
-        "kind": "song",
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
-      "artistName": "מקהלת שירה",
-      "artistChannelId": "UCT6JlUQFuSe_4zQ_9cQpJWA",
-      "aliasesUsed": [
-        "מקהלת שירה",
-        "A singing choir",
-        "mkhlt shirh",
-        "mkhlt shir",
-        "mkhlt shyrh",
-        "mkhlt shyr"
-      ],
-      "title": "Rozo D’Shabbos (רזא דשבת)",
-      "expectedType": "SINGLE",
-      "bestScore": 75,
-      "details": {
-        "titleScore": 60,
-        "artistScore": 20,
-        "artistGatePassed": false,
-        "titleGatePassed": true,
-        "candidateTitle": "Rozo D’Shabbos (רזא דשבת) - EP",
-        "candidateArtist": "The Shira Choir, Yecheskel Brecher & Mendy Hershkowitz Band",
-        "wrapperType": "track",
-        "kind": "song",
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
-      "artistName": "מקהלת שירה",
-      "artistChannelId": "UCT6JlUQFuSe_4zQ_9cQpJWA",
-      "aliasesUsed": [
-        "מקהלת שירה",
-        "A singing choir",
-        "mkhlt shirh",
-        "mkhlt shir",
-        "mkhlt shyrh",
-        "mkhlt shyr"
-      ],
-      "title": "Galei Kevoid (גלה כבוד)",
-      "expectedType": "SINGLE",
-      "bestScore": 75,
-      "details": {
-        "titleScore": 60,
-        "artistScore": 20,
-        "artistGatePassed": false,
-        "titleGatePassed": true,
-        "candidateTitle": "Galei Kevoid (גלה כבוד) - Single",
-        "candidateArtist": "Dovy Meisels, Tzali Gold & The Shira Choir",
-        "wrapperType": "track",
-        "kind": "song",
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
-      "artistName": "מקהלת שירה",
-      "artistChannelId": "UCT6JlUQFuSe_4zQ_9cQpJWA",
-      "aliasesUsed": [
-        "מקהלת שירה",
-        "A singing choir",
-        "mkhlt shirh",
-        "mkhlt shir",
-        "mkhlt shyrh",
-        "mkhlt shyr"
-      ],
-      "title": "Shofar (שופר)",
-      "expectedType": "SINGLE",
-      "bestScore": 75,
-      "details": {
-        "titleScore": 60,
-        "artistScore": 20,
-        "artistGatePassed": false,
-        "titleGatePassed": true,
-        "candidateTitle": "Shofar (שופר) - Single",
-        "candidateArtist": "Shaya Lebron, The Shira Choir & Mendy Hershkowitz Band",
+        "candidateTitle": "Kol Dodi Dofeik (קול דודי דופק) - Single",
+        "candidateArtist": "Avrum Mordche Schwartz, Dovy Meisels & The Shira Choir",
         "wrapperType": "track",
         "kind": "song",
         "rapidfuzzEnabled": true
@@ -4906,8 +4802,8 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwjZ"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwjt"
     }
   ],
-  "completedAt": "2026-12-28T09:03:54.237739+00:00"
+  "completedAt": "2026-12-29T09:02:38.638927+00:00"
 }

@@ -185111,5 +185111,63 @@
       "primaryGenreName": "Worldwide",
       "isStreamable": true
     }
+  ],
+  "{\"aliases\": [\"בריו חקשור\", \"Rio Hekchor\", \"brio chkshor\", \"brio chkshur\", \"brio chkshvr\", \"brio chkshwr\"], \"country\": \"IL\", \"expectedType\": \"ALBUM\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"Baryo Vol. 2\"}": [
+    {
+      "wrapperType": "collection",
+      "collectionType": "Album",
+      "artistId": 993785975,
+      "collectionId": 1046905150,
+      "artistName": "Baryo Hakshur",
+      "collectionName": "Baryo, Vol. 2",
+      "collectionCensoredName": "Baryo, Vol. 2",
+      "artistViewUrl": "https://music.apple.com/il/artist/baryo-hakshur/993785975?uo=4",
+      "collectionViewUrl": "https://music.apple.com/il/album/baryo-vol-2/1046905150?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/af/ab/0aafab5b-377a-01cf-6d59-5f0937712135/cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/af/ab/0aafab5b-377a-01cf-6d59-5f0937712135/cover.jpg/100x100bb.jpg",
+      "collectionPrice": 32.9,
+      "collectionExplicitness": "notExplicit",
+      "trackCount": 12,
+      "copyright": "℗ 2015 Singold",
+      "country": "ISR",
+      "currency": "ILS",
+      "releaseDate": "2015-10-10T07:00:00Z",
+      "primaryGenreName": "Worldwide"
+    }
+  ],
+  "{\"aliases\": [\"מקהלת שירה\", \"A singing choir\", \"mkhlt shirh\", \"mkhlt shir\", \"mkhlt shyrh\", \"mkhlt shyr\"], \"country\": \"IL\", \"expectedType\": \"SINGLE\", \"scriptVersion\": \"itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres\", \"title\": \"Kol Dodi Dofeik (קול דודי דופק)\"}": [
+    {
+      "wrapperType": "track",
+      "kind": "song",
+      "artistId": 1448135221,
+      "collectionId": 6834518945,
+      "trackId": 6834518950,
+      "artistName": "Avrum Mordche Schwartz, Dovy Meisels & The Shira Choir",
+      "collectionName": "Kol Dodi Dofeik (קול דודי דופק) - Single",
+      "trackName": "Kol Dodi Dofeik (קול דודי דופק)",
+      "collectionCensoredName": "Kol Dodi Dofeik (קול דודי דופק) - Single",
+      "trackCensoredName": "Kol Dodi Dofeik (קול דודי דופק)",
+      "artistViewUrl": "https://music.apple.com/il/artist/avrum-mordche-schwartz/1448135221?uo=4",
+      "collectionViewUrl": "https://music.apple.com/il/album/kol-dodi-dofeik-%D7%A7%D7%95%D7%9C-%D7%93%D7%95%D7%93%D7%99-%D7%93%D7%95%D7%A4%D7%A7/6834518945?i=6834518950&uo=4",
+      "trackViewUrl": "https://music.apple.com/il/album/kol-dodi-dofeik-%D7%A7%D7%95%D7%9C-%D7%93%D7%95%D7%93%D7%99-%D7%93%D7%95%D7%A4%D7%A7/6834518945?i=6834518950&uo=4",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/18/71/e3187175-2c97-60a8-3f1a-385018f9f76c/mzaf_13415712112675535709.plus.aac.p.m4a",
+      "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/03/fa/0403fafa-23d3-221b-a74f-4924542cbd1a/198473896777.jpg/30x30bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/03/fa/0403fafa-23d3-221b-a74f-4924542cbd1a/198473896777.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/03/fa/0403fafa-23d3-221b-a74f-4924542cbd1a/198473896777.jpg/100x100bb.jpg",
+      "collectionPrice": 2.9,
+      "trackPrice": 2.9,
+      "releaseDate": "2024-04-10T12:00:00Z",
+      "collectionExplicitness": "notExplicit",
+      "trackExplicitness": "notExplicit",
+      "discCount": 1,
+      "discNumber": 1,
+      "trackCount": 1,
+      "trackNumber": 1,
+      "trackTimeMillis": 361953,
+      "country": "ISR",
+      "currency": "ILS",
+      "primaryGenreName": "Jewish Music",
+      "isStreamable": true
+    }
   ]
 }
