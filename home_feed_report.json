@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:53:36.122783+00:00",
+  "generatedAt": "2026-12-30T08:45:09.382117+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -27,8 +27,8 @@
   "artistNetworkReads": 284,
   "artistReadErrors": 2,
   "youtubeExpandErrors": 0,
-  "youtubeAlbumSourceItems": 550,
-  "youtubeSingleSourceItems": 896,
+  "youtubeAlbumSourceItems": 551,
+  "youtubeSingleSourceItems": 899,
   "youtubePopularSongSourceItems": 1201,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
@@ -44,16 +44,16 @@
   ],
   "youtubeAlbumDrilldownReads": 0,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 12,
-  "itunesCacheHits": 1444,
+  "itunesNetworkReads": 0,
+  "itunesCacheHits": 1450,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
   "itemsSkippedNoItunesCandidate": 282,
-  "itemsSkippedWeakItunesCandidate": 54,
+  "itemsSkippedWeakItunesCandidate": 57,
   "itemsSkippedMissingItunesReleaseDate": 24,
-  "itemsSkippedOldRelease": 902,
+  "itemsSkippedOldRelease": 903,
   "itemsGeneratedBeforeDedupe": 184,
   "itemsGeneratedAfterDedupe": 170,
   "albumsGeneratedAfterDedupe": 19,
@@ -4417,7 +4417,7 @@
         "mkhlt shyrh",
         "mkhlt shyr"
       ],
-      "title": "Kol Dodi Dofeik (קול דודי דופק)",
+      "title": "Raneni (רננו)",
       "expectedType": "SINGLE",
       "bestScore": 75,
       "details": {
@@ -4425,8 +4425,86 @@
         "artistScore": 20,
         "artistGatePassed": false,
         "titleGatePassed": true,
-        "candidateTitle": "Kol Dodi Dofeik (קול דודי דופק) - Single",
-        "candidateArtist": "Avrum Mordche Schwartz, Dovy Meisels & The Shira Choir",
+        "candidateTitle": "Raneni (רננו) - Single",
+        "candidateArtist": "Shaya Lebron, Mendy Hershkowitz Band & The Shira Choir",
+        "wrapperType": "track",
+        "kind": "song",
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
+      "artistName": "מקהלת שירה",
+      "artistChannelId": "UCT6JlUQFuSe_4zQ_9cQpJWA",
+      "aliasesUsed": [
+        "מקהלת שירה",
+        "A singing choir",
+        "mkhlt shirh",
+        "mkhlt shir",
+        "mkhlt shyrh",
+        "mkhlt shyr"
+      ],
+      "title": "Rozo D’Shabbos (רזא דשבת)",
+      "expectedType": "SINGLE",
+      "bestScore": 75,
+      "details": {
+        "titleScore": 60,
+        "artistScore": 20,
+        "artistGatePassed": false,
+        "titleGatePassed": true,
+        "candidateTitle": "Rozo D’Shabbos (רזא דשבת) - EP",
+        "candidateArtist": "The Shira Choir, Yecheskel Brecher & Mendy Hershkowitz Band",
+        "wrapperType": "track",
+        "kind": "song",
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
+      "artistName": "מקהלת שירה",
+      "artistChannelId": "UCT6JlUQFuSe_4zQ_9cQpJWA",
+      "aliasesUsed": [
+        "מקהלת שירה",
+        "A singing choir",
+        "mkhlt shirh",
+        "mkhlt shir",
+        "mkhlt shyrh",
+        "mkhlt shyr"
+      ],
+      "title": "Galei Kevoid (גלה כבוד)",
+      "expectedType": "SINGLE",
+      "bestScore": 75,
+      "details": {
+        "titleScore": 60,
+        "artistScore": 20,
+        "artistGatePassed": false,
+        "titleGatePassed": true,
+        "candidateTitle": "Galei Kevoid (גלה כבוד) - Single",
+        "candidateArtist": "Dovy Meisels, Tzali Gold & The Shira Choir",
+        "wrapperType": "track",
+        "kind": "song",
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
+      "artistName": "מקהלת שירה",
+      "artistChannelId": "UCT6JlUQFuSe_4zQ_9cQpJWA",
+      "aliasesUsed": [
+        "מקהלת שירה",
+        "A singing choir",
+        "mkhlt shirh",
+        "mkhlt shir",
+        "mkhlt shyrh",
+        "mkhlt shyr"
+      ],
+      "title": "Shofar (שופר)",
+      "expectedType": "SINGLE",
+      "bestScore": 75,
+      "details": {
+        "titleScore": 60,
+        "artistScore": 20,
+        "artistGatePassed": false,
+        "titleGatePassed": true,
+        "candidateTitle": "Shofar (שופר) - Single",
+        "candidateArtist": "Shaya Lebron, The Shira Choir & Mendy Hershkowitz Band",
         "wrapperType": "track",
         "kind": "song",
         "rapidfuzzEnabled": true
@@ -4802,8 +4880,8 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwjt"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwjK"
     }
   ],
-  "completedAt": "2026-12-29T09:02:38.638927+00:00"
+  "completedAt": "2026-12-30T08:53:21.953043+00:00"
 }
