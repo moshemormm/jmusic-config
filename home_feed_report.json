@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:45:09.382117+00:00",
+  "generatedAt": "2026-12-31T08:42:10.331212+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -24,16 +24,16 @@
   "itunes429SleepSeconds": 90,
   "itunesMaxRetries": 2,
   "maxItunesLookupsTotal": 1000,
-  "artistNetworkReads": 284,
-  "artistReadErrors": 2,
+  "artistNetworkReads": 283,
+  "artistReadErrors": 3,
   "youtubeExpandErrors": 0,
-  "youtubeAlbumSourceItems": 551,
-  "youtubeSingleSourceItems": 899,
-  "youtubePopularSongSourceItems": 1201,
+  "youtubeAlbumSourceItems": 547,
+  "youtubeSingleSourceItems": 890,
+  "youtubePopularSongSourceItems": 1200,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 6,
-  "artistGenreArtistsGenerated": 384,
+  "artistGenreArtistsGenerated": 382,
   "supportedGenres": [
     "hasidic",
     "israeli",
@@ -42,19 +42,19 @@
     "alternative",
     "american_pop"
   ],
-  "youtubeAlbumDrilldownReads": 0,
+  "youtubeAlbumDrilldownReads": 1,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 0,
-  "itunesCacheHits": 1450,
+  "itunesNetworkReads": 12,
+  "itunesCacheHits": 1435,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
-  "itemsSkippedNoItunesCandidate": 282,
-  "itemsSkippedWeakItunesCandidate": 57,
+  "itemsSkippedNoItunesCandidate": 277,
+  "itemsSkippedWeakItunesCandidate": 54,
   "itemsSkippedMissingItunesReleaseDate": 24,
-  "itemsSkippedOldRelease": 903,
-  "itemsGeneratedBeforeDedupe": 184,
+  "itemsSkippedOldRelease": 897,
+  "itemsGeneratedBeforeDedupe": 185,
   "itemsGeneratedAfterDedupe": 170,
   "albumsGeneratedAfterDedupe": 19,
   "singlesGeneratedAfterDedupe": 151,
@@ -3538,48 +3538,6 @@
       }
     },
     {
-      "artistName": "TYH Boys",
-      "artistChannelId": "UCtQiRYkrvrMlTmqEQy78vAA",
-      "aliasesUsed": [
-        "TYH Boys"
-      ],
-      "title": "CHANUKA – A Live Piano Album",
-      "expectedType": "ALBUM",
-      "bestScore": 34,
-      "details": {
-        "titleScore": 0,
-        "artistScore": 28,
-        "artistGatePassed": true,
-        "titleGatePassed": false,
-        "candidateTitle": "Billionaire - Single",
-        "candidateArtist": "Thank You Hashem & TYH Boys",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
-      "artistName": "TYH Boys",
-      "artistChannelId": "UCtQiRYkrvrMlTmqEQy78vAA",
-      "aliasesUsed": [
-        "TYH Boys"
-      ],
-      "title": "Healing Melodies 5 (Acapella)",
-      "expectedType": "ALBUM",
-      "bestScore": 66,
-      "details": {
-        "titleScore": 60,
-        "artistScore": 0,
-        "artistGatePassed": false,
-        "titleGatePassed": true,
-        "candidateTitle": "Healing Melodies 5 (Acapella)",
-        "candidateArtist": "Thank You Hashem",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
       "artistName": "Yidi Bialostozky",
       "artistChannelId": "UCsOh9VaqwlAyjoS7cU1nxdw",
       "aliasesUsed": [
@@ -4765,32 +4723,6 @@
       }
     },
     {
-      "artistName": "צליל וזמר",
-      "artistChannelId": "UCAPjT-v_5MLUUFra6tb-Pkg",
-      "aliasesUsed": [
-        "צליל וזמר",
-        "Sound and singer",
-        "tzlil ozmr",
-        "tzlil ozmer",
-        "tzlil uzmr",
-        "tzlil uzmer"
-      ],
-      "title": "Volume 2",
-      "expectedType": "ALBUM",
-      "bestScore": 6,
-      "details": {
-        "titleScore": 0,
-        "artistScore": 0,
-        "artistGatePassed": false,
-        "titleGatePassed": false,
-        "candidateTitle": "A Rush of Blood to the Head",
-        "candidateArtist": "Coldplay",
-        "wrapperType": "collection",
-        "kind": null,
-        "rapidfuzzEnabled": true
-      }
-    },
-    {
       "artistName": "שמוליק קליין",
       "artistChannelId": "UCDL3ZI-bidleJqCdmLFgsCw",
       "aliasesUsed": [
@@ -4872,6 +4804,12 @@
   "warnings": [
     {
       "type": "artist_read_failed",
+      "artistName": "TYH Boys",
+      "artistChannelId": "UCtQiRYkrvrMlTmqEQy78vAA",
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CBIQ8JMBGAEiEwim"
+    },
+    {
+      "type": "artist_read_failed",
       "artistName": "גלעד פוטולסקי",
       "artistChannelId": "UCeki_KBPssr3gz3Zl53DDCQ",
       "message": "'musicImmersiveHeaderRenderer'"
@@ -4880,8 +4818,8 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwjK"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwi1"
     }
   ],
-  "completedAt": "2026-12-30T08:53:21.953043+00:00"
+  "completedAt": "2026-12-31T08:51:13.064069+00:00"
 }
