@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:42:10.331212+00:00",
+  "generatedAt": "2027-01-01T08:58:19.587924+00:00",
   "strategy": "itunes_metadata_with_youtube_playback_ids_hebrew_transliteration_monthly_genre_sort",
   "scriptVersion": "itunes_hebrew_transliteration_rapidfuzz_v5_monthly_genres",
   "allowedArtistsCount": 286,
@@ -24,16 +24,16 @@
   "itunes429SleepSeconds": 90,
   "itunesMaxRetries": 2,
   "maxItunesLookupsTotal": 1000,
-  "artistNetworkReads": 283,
-  "artistReadErrors": 3,
+  "artistNetworkReads": 284,
+  "artistReadErrors": 2,
   "youtubeExpandErrors": 0,
-  "youtubeAlbumSourceItems": 547,
-  "youtubeSingleSourceItems": 890,
-  "youtubePopularSongSourceItems": 1200,
+  "youtubeAlbumSourceItems": 551,
+  "youtubeSingleSourceItems": 896,
+  "youtubePopularSongSourceItems": 1201,
   "popularArtistsGenerated": 20,
   "popularSongsGenerated": 20,
   "artistGenreShelvesGenerated": 6,
-  "artistGenreArtistsGenerated": 382,
+  "artistGenreArtistsGenerated": 384,
   "supportedGenres": [
     "hasidic",
     "israeli",
@@ -44,20 +44,20 @@
   ],
   "youtubeAlbumDrilldownReads": 1,
   "youtubeAlbumDrilldownErrors": 0,
-  "itunesNetworkReads": 12,
-  "itunesCacheHits": 1435,
+  "itunesNetworkReads": 6,
+  "itunesCacheHits": 1446,
   "itunes429Count": 0,
   "itunesRequestErrors": 0,
   "itunesLookupsSkippedByLimit": 0,
   "itemsSkippedMissingBrowseIdOrTitle": 0,
-  "itemsSkippedNoItunesCandidate": 277,
-  "itemsSkippedWeakItunesCandidate": 54,
+  "itemsSkippedNoItunesCandidate": 282,
+  "itemsSkippedWeakItunesCandidate": 56,
   "itemsSkippedMissingItunesReleaseDate": 24,
-  "itemsSkippedOldRelease": 897,
+  "itemsSkippedOldRelease": 900,
   "itemsGeneratedBeforeDedupe": 185,
   "itemsGeneratedAfterDedupe": 170,
-  "albumsGeneratedAfterDedupe": 19,
-  "singlesGeneratedAfterDedupe": 151,
+  "albumsGeneratedAfterDedupe": 17,
+  "singlesGeneratedAfterDedupe": 153,
   "artistsWithAutoAliases": [
     {
       "artistName": "אבי אילסון",
@@ -3538,6 +3538,48 @@
       }
     },
     {
+      "artistName": "TYH Boys",
+      "artistChannelId": "UCtQiRYkrvrMlTmqEQy78vAA",
+      "aliasesUsed": [
+        "TYH Boys"
+      ],
+      "title": "CHANUKA – A Live Piano Album",
+      "expectedType": "ALBUM",
+      "bestScore": 34,
+      "details": {
+        "titleScore": 0,
+        "artistScore": 28,
+        "artistGatePassed": true,
+        "titleGatePassed": false,
+        "candidateTitle": "Billionaire - Single",
+        "candidateArtist": "Thank You Hashem & TYH Boys",
+        "wrapperType": "collection",
+        "kind": null,
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
+      "artistName": "TYH Boys",
+      "artistChannelId": "UCtQiRYkrvrMlTmqEQy78vAA",
+      "aliasesUsed": [
+        "TYH Boys"
+      ],
+      "title": "Healing Melodies 5 (Acapella)",
+      "expectedType": "ALBUM",
+      "bestScore": 66,
+      "details": {
+        "titleScore": 60,
+        "artistScore": 0,
+        "artistGatePassed": false,
+        "titleGatePassed": true,
+        "candidateTitle": "Healing Melodies 5 (Acapella)",
+        "candidateArtist": "Thank You Hashem",
+        "wrapperType": "collection",
+        "kind": null,
+        "rapidfuzzEnabled": true
+      }
+    },
+    {
       "artistName": "Yidi Bialostozky",
       "artistChannelId": "UCsOh9VaqwlAyjoS7cU1nxdw",
       "aliasesUsed": [
@@ -4804,12 +4846,6 @@
   "warnings": [
     {
       "type": "artist_read_failed",
-      "artistName": "TYH Boys",
-      "artistChannelId": "UCtQiRYkrvrMlTmqEQy78vAA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CBIQ8JMBGAEiEwim"
-    },
-    {
-      "type": "artist_read_failed",
       "artistName": "גלעד פוטולסקי",
       "artistChannelId": "UCeki_KBPssr3gz3Zl53DDCQ",
       "message": "'musicImmersiveHeaderRenderer'"
@@ -4818,8 +4854,8 @@
       "type": "artist_read_failed",
       "artistName": "מאיר אדלר",
       "artistChannelId": "UCnjvomNC0hBYdspNrimD3eA",
-      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwi1"
+      "message": "\"Unable to find 'twoColumnBrowseResultsRenderer' using path ['contents', 'twoColumnBrowseResultsRenderer', 'tabs', 0, 'tabRenderer', 'content', 'sectionListRenderer', 'contents'] on {'singleColumnBrowseResultsRenderer': {'tabs': [{'tabRenderer': {'endpoint': {'clickTrackingParams': 'CA4Q8JMBGAEiEwiQ"
     }
   ],
-  "completedAt": "2026-12-31T08:51:13.064069+00:00"
+  "completedAt": "2027-01-01T09:06:08.269417+00:00"
 }
